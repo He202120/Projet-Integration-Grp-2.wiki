@@ -1,4 +1,4 @@
-# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football   
+# Projet d'intégration - Groupe 2 - Gestionnaire parking
 
 ## Membres du groupe
 
