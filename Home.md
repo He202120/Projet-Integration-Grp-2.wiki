@@ -16,5 +16,5 @@ Non définit
 ## Technologies choisies
 
 * Backend : Express
-* Frontend : React
+* Frontend : React/JS & Python
 * Base de données : Non définit
