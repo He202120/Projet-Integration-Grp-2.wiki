@@ -51,7 +51,6 @@ Non définit
 
 
 
-## ESLint Configuration
 
 ### Environnement
 
@@ -62,15 +61,6 @@ Non définit
 ### Options du Parser
 
 
-### Répertoires et Fichiers Ignorés
 
-
-### Paramètres React
-
-
-### Plugins
-
-
-### Règles Spécifiques
 
 
