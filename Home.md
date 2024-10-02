@@ -1,6 +1,6 @@
 ## Table des matières
 
-- [Membres du groupe](#membres-du-groupe)
+
 - [Description du projet](#description-du-projet)
 - [1. Organisation du groupe](#1-organisation-du-groupe)
 - [2. Ambiance dans le groupe](#2-ambiance-dans-le-groupe)
@@ -17,7 +17,7 @@
 
 
 
-## Membres du groupe
+- [Membres du groupe](#membres-du-groupe)
 
 Nom | Pseudo Github | US |
 --- | ------------- | ---------- | 
