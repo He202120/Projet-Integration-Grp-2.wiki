@@ -13,11 +13,7 @@ XXXXX | XXXXX | [Lien US]|
 
 Non définit  
 
-## Technologies choisies
 
-* Backend : Express
-* Frontend : React/JS & Python
-* Base de données : Non définit
 
 # 1. Organisation du groupe
 
@@ -43,8 +39,12 @@ Non définit
 
 ## 3.4 Outils de développement
 
+* Backend : Express
+* Frontend : React/JS & Python
+* Base de données : Non définit
 
-## 3.4 outils Electronique 
+
+## 3.4 Outils Electronique 
 
 
 # 4. Qualité du code
