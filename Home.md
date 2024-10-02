@@ -35,6 +35,7 @@ Non définit
 
 ## 3.3 Outils de communication et de partage
 
+Utilisation de Discord et Microsoft Teams.
 
 
 ## 3.4 Outils de développement
