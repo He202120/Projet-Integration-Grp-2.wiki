@@ -5,12 +5,12 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Charlier.M | He202120 | 
-Dimitri.M | HE202140 | 
+Meeus.D | HE202140 | 
 Ciamala-K. G. | CiamalaKombeGreg |  
 Zanmo.W | zawil-10 |  
-[nom étud 5] | [pseudo] | [Lien US] | [Lien US]
-[nom étud 6] | [pseudo] | [Lien US] | [Lien US]
-[nom étud 7] | [pseudo] | [Lien US] | [Lien US] 
+Verkyndt.J | [pseudo] | [Lien US] | [Lien US]
+Scalais.F | [pseudo] | [Lien US] | [Lien US]
+Tran Thi.T | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
