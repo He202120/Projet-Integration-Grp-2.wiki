@@ -30,7 +30,6 @@ Zanmo.W | zawil-10 |
 
 ## Video de présentation du site
 
-https://www.youtube.com/watch?v=xhxfkI9azlc
 
 
 ## Liens vers les outils
