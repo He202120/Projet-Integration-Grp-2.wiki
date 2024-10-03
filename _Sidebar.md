@@ -8,7 +8,7 @@
 - [6. Sprints](#sprints)
 - [7. Technologies](#technologies)
 - [8. Méthodologie](#méthodologie)
-- [9. Architecture / Schémas](#architecture--schémas)
+- [9. Architecture / Schémas](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Architecture)
 - [10. Testing](#testing)
 - [11. Sécurité](#sécurité)
 - [12. Hébergement et Déploiement](#hébergement-et-déploiement)
