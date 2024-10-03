@@ -17,6 +17,7 @@ Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il v
 
 ## Technologies choisies
 
+* traitement de l'image : python
 * Backend : Express
 * Frontend : React
 * Base de données : MongoDb
