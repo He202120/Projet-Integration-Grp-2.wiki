@@ -15,12 +15,12 @@ Tran Thi.T | Schuuka |  |
 ### Idée du projet :   
 Gestionnaire de parking où il faut pré-enregistrer sa plaque pour pouvoir entrer. Une caméra qui va lire la plaque d'immatriculation et laisser passer seulement les plaques enregistrées dans la base de données. Lorsque la porte s'ouvre, l'utilisateur reçoit l'endroit où il doit se garer.
 
-### [Lien vers le résumé des activités]
+### Lien vers le résumé des activités
 
 ### Lien vers l'application  
 
-### [Lien vers le gestionnaire de sources]
+### Lien vers le gestionnaire de sources
 
-### [Lien vers le gestionnaire de tâches]
+### Lien vers le gestionnaire de tâches
 
-### [Lien vers le gestionnaire de temps]
+### Lien vers le gestionnaire de temps
