@@ -26,7 +26,7 @@
 
 - [13. DevOps - CI/CD - Outils](https://github.com/He202120/Projet-Integration-Grp-2/wiki/DevOps,-CI-CD,-Outils)   
 
-- [14. GDPR](https://github.com/He202120/Projet-Integration-Grp-2/wiki/GDPR)   
+- [14. RGPD](https://github.com/He202120/Projet-Integration-Grp-2/wiki/RGPD)   
 
 - [15. RSE](https://github.com/He202120/Projet-Integration-Grp-2/wiki/RSE)   
 
