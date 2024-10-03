@@ -1,0 +1,1 @@
+- Chaque étudiant décrit son rôle, ses contributions, le temps de travail, les apprentissages et appréciations.
