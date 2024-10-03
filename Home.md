@@ -1,28 +1,10 @@
 ## Membres du groupe
 
-Nom | Pseudo Github | US |
---- | ------------- | ---------- | 
-Charlier.M | He202120 | [Lien US] |
-Ciamala-K.G | CiamalaKombeGreg | [Lien US] |
-XXXXX | XXXXX | [Lien US] |
-
-## Description du projet
-
-Non défini  
-
-# 1. Organisation du groupe
-
-# 2. Ambiance dans le groupe
-# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football   
-
-## Membres du groupe
-
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Charlier.M | He202120 | 
 Dimitri.M | HE202140 |  
 Ciamala-K. G. | CiamalaKombeGreg | 
-[nom étud 4] | [pseudo] | 
 Zanmo.W | zawil-10 | 
 [nom étud 4] | [pseudo] | 
 [nom étud 4] | [pseudo] | 
