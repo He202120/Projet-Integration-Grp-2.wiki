@@ -1,6 +1,6 @@
 # Table des matières
 
-- [1. Infos de base et Liens](#infos-de-base-et-liens)
+- [1. Infos de base et Liens](https://github.com/He202120/Projet-Integration-Grp-2/wiki)
 - [2. Client](#client)
 - [3. Projet](#projet)
 - [4. Backlog](#backlog)
