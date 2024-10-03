@@ -1,6 +1,6 @@
 # Table des matières
 
-[Home](Home)
+- [Home](Home)
 - [Client](client)
 - [Projet](projet)
 - [Backlog](backlog)
