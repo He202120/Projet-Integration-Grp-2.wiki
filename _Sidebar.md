@@ -28,7 +28,7 @@
 
 - [14. GDPR](https://github.com/He202120/Projet-Integration-Grp-2/wiki/GDPR)   
 
-- [15. RSE](#[rse](https://github.com/He202120/Projet-Integration-Grp-2/wiki/RSE)   
+- [15. RSE](https://github.com/He202120/Projet-Integration-Grp-2/wiki/RSE)   
 
 - [16. Aspects à mettre en avant](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Aspects-%C3%A0-mettre-en-avant)  
 
