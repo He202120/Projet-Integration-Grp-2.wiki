@@ -1,19 +1,19 @@
+# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football   
+
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Charlier.M | He202120 | 
-Dimitri.M | HE202140 |  
-Ciamala-K. G. | CiamalaKombeGreg | 
-Zanmo.W | zawil-10 | 
-[nom étud 4] | [pseudo] | 
-[nom étud 4] | [pseudo] | 
-[nom étud 4] | [pseudo] |  
+Charlier.M | He202120 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-02) | [Lien US] 
+Dimitri.M | HE202140 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-04)| [Lien US] 
+Ciamala-K. G. | CiamalaKombeGreg | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#2-epics) | [Lien US] 
+[nom étud 4] | [pseudo] | [Lien US] | [Lien US]
+Zanmo.W | zawil-10 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-03) | [Lien US]  
 
 
 ## Description du projet
 
- 
+Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il voudrait un site web permettant à lui et son équipe de s'occuper de la gestion du club.    
 
 ## Technologies choisies
 
@@ -23,41 +23,19 @@ Zanmo.W | zawil-10 |
 
 ## Site du projet
 
-
+[Accès au site du projet](https://wetterenmanager.xyz/)
 
 ## Video de présentation du site
 
-
+https://www.youtube.com/watch?v=xhxfkI9azlc
 
 
 ## Liens vers les outils
 
+* [Gestionnaire de joueurs](https://url_to_fill)
+* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de temps](https://url_to_fill)
+* [Fichier de suivi](https://url_to_fill)
+* [Documentation de l'API](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/API)
 
 
-
-
-# 3. Outils utilisés
-
-## 3.1 Gestionnaire de tâches
-
-## 3.2 Gestionnaire de temps
-
-## 3.3 Outils de communication et de partage
-
-Utilisation de Discord et Microsoft Teams.
-
-## 3.4 Outils de développement
-
-* Backend : Express
-* Frontend : React/JS & Python
-* Base de données : Non défini
-
-## 3.5 Outils Electronique 
-
-# 4. Qualité du code
-
-### Environnement
-
-### Configurations Étendues
-
-### Options du Parser
