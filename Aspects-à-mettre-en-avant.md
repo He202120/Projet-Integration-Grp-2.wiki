@@ -1,0 +1,1 @@
+Points à valoriser dans le projet : originalité, complexité, fierté de l'équipe.
