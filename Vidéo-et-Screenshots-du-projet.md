@@ -1,0 +1,2 @@
+- Lien vers la vidéo commune (2-3 min) présentant le projet
+- Screenshots ou photos du projet (min 5, max 15)
