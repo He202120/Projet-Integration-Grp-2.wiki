@@ -1,0 +1,3 @@
+# Architecture
+
+## Schéma de fonctionnement
