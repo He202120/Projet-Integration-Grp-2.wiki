@@ -1,0 +1,2 @@
+- Liste des ressources utilisées (sites web, livres, vidéos, etc.)
+- Indiquer toute utilisation d'une IA générative (type GPT, Copilot, etc.)
