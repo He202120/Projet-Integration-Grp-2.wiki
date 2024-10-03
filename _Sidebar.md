@@ -4,7 +4,7 @@
 
 - [2. Client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client)  
 
-- [3. Projet](#[projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet)  
+- [3. Projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet)  
 
 - [4. Backlog](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Backlog)  
 
