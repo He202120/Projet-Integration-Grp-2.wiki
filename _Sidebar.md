@@ -38,6 +38,6 @@
 
 - [19. Résumés personnels](https://github.com/He202120/Projet-Integration-Grp-2/wiki/R%C3%A9sum%C3%A9s-personnels)   
 
-- [20. US personnelles + Vidéos](https://github.com/He202120/Projet-Integration-Grp-2/wiki/)   
+- [20. US personnelles + Vidéos](https://github.com/He202120/Projet-Integration-Grp-2/wiki/US-personnelles---Vid%C3%A9os)   
 
 - [21. Vidéo et Screenshots du projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/)  
