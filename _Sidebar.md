@@ -22,7 +22,7 @@
 
 - [11. Sécurité](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sécurité)   
 
-- [12. Hébergement et Déploiement](https://github.com/He202120/Projet-Integration-Grp-2/wiki/)   
+- [12. Hébergement et Déploiement](https://github.com/He202120/Projet-Integration-Grp-2/wiki/H%C3%A9bergement-et-D%C3%A9ploiement)   
 
 - [13. DevOps - CI/CD - Outils](https://github.com/He202120/Projet-Integration-Grp-2/wiki/)   
 
