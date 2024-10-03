@@ -20,12 +20,16 @@ Tran Thi.T | Schuuka |  |
 Gestionnaire de parking où il faut pré-enregistrer sa plaque pour pouvoir entrer. Une caméra qui va lire la plaque d'immatriculation et qui va laisser passer seulement les plaques enregistrer dans la base de donnée. Lorsque la porte s'ouvre l'utilisateur reçoit l'endroit où il doit se garer.  
 
 ### Lien vers le résumé des activitées :   
+https://github.com/users/He202120/projects/4  
 
 ### Lien vers l'application : 
 
-### Lien vers le gestionnaire de sources : 
+### Lien vers le gestionnaire de sources :  
+ 
 
-### Lien vers le gestionnaire de tâches : 
+### Lien vers le gestionnaire de tâches :   
+https://github.com/users/He202120/projects/4
 
-### Lien vers le gestionnaire de temps : 
+### Lien vers le gestionnaire de temps :   
+https://github.com/users/He202120/projects/4
 
