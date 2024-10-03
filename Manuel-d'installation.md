@@ -1,0 +1,1 @@
+Procédure pour installer le projet (pas un manuel d'utilisation)
