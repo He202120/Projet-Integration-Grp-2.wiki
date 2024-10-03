@@ -32,7 +32,7 @@
 
 - [16. Aspects à mettre en avant](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Aspects-%C3%A0-mettre-en-avant)  
 
-- [17. Manuel d'installation](https://github.com/He202120/Projet-Integration-Grp-2/wiki/)   
+- [17. Manuel d'installation](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Manuel-d'installation)   
 
 - [18. Ressources](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Ressources)  
 
