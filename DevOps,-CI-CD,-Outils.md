@@ -1,0 +1,2 @@
+- Automatisations mises en place (déploiement, tests, etc.)
+- Outils utilisés pour la gestion du projet (lien avec cours de gestion de projet)
