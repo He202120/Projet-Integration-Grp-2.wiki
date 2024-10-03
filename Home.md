@@ -13,18 +13,17 @@ Scalais.F | [pseudo] | [Lien US] | [Lien US]
 Tran Thi.T | Schuuka |  | 
 
 
-## Description du projet
+## Infos de base
 
    
 
-## Technologies choisies
-
+## CLient
 * traitement de l'image : python
 * Backend : Express
 * Frontend : React
 * Base de données : MongoDb
 
-## Site du projet
+## Projet
 
 
 
