@@ -10,7 +10,7 @@
 
 - [5. Intégration](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Intégration)  
 
-- [6. Sprints](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprints)  
+- [6. Sprints](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint)  
 
 - [7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)  
 
