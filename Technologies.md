@@ -2,7 +2,7 @@
 
 ## Technologies utilisées et justification
 
-### 3. Frontend : React
+### 1. Frontend : React
 
 ### 2. Backend
 
