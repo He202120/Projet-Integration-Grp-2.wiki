@@ -14,7 +14,7 @@
 
 [7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)  
 
-[8. Méthodologie](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Méthodologie)   
+[8. Méthodologie](https://github.com/He202120/Projet-Integration-Grp-2/wiki/M%C3%A9thodologie)   
 
 [9. Architecture / Schémas](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Architecture)   
 
