@@ -3,6 +3,7 @@
 ## A. Sprint Planning Meeting:
 - Liste des US choisies, total de points (ou heures)
 - Aspects intéressants du déroulement, points de désaccord, etc.
+
 Lors de notre premier sprint, nous avons abordé les sujets de base comme : 
 - Les différentes US que nous allons réaliser pour notre projet 
 - Les différentes technologies utilisées dans notre projet comme le front, le back, les différents composants électroniques
