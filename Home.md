@@ -6,7 +6,7 @@ Charlier.M | He202120 |  |
 Meeus.D | HE202140 |  |
 Ciamala-K. G. | CiamalaKombeGreg |  |
 Zanmo.W | zawil-10 |  |
-Verkyndt.J | [pseudo] | [Lien US] | [Lien US]  
+Verkyndt.J | JeromeVerkyndt |  | [  
 Scalais.F | Fscalais |  |  
 Tran Thi.T | Schuuka |  |  
 
