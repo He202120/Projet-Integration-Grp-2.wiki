@@ -9,6 +9,7 @@ Lors de notre premier sprint, nous avons abordé les sujets de base comme :
 - Les différentes technologies utilisées dans notre projet comme le front, le back, les différents composants électroniques
 - Nous avons aussi abordé la façon dont nous allons nous y prendre pour réaliser le traitement des plaques de voitures au format numérique
 - Nous avons aussi réparti qui va s'occuper de quoi, comme la partie web et la partie électronique
+- Assemblage des premières maquets pour la partie modbile.
 
 ## B. Daily Scrum Meeting:
 - Comment avez-vous communiqué durant le sprint ?
