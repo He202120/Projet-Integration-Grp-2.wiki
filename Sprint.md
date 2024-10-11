@@ -29,12 +29,15 @@ Lors de notre premier sprint, nous avons abordé les sujets de base comme :
 ## Sprint 2 | Planning Meeting:
 **Lors de ce planning, nous avons redéfinit les priorités et points pour chaque élément du backlog, tout en définissant lesquelles allaient être réalisée pour ce sprint de deux semaines.**
 
+Certaines US ont été rajoutées à l'exemple de:
+
+
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b)
 
-Lors de ce deuxième sprint, d'autres points ont été abordées: 
-- La vélocité de ce sprint qui est de
-- Les différentes technologies utilisées dans notre projet comme le front, le back, les différents composants électroniques
-- Nous avons aussi abordé la façon dont nous allons nous y prendre pour réaliser le traitement des plaques de voitures au format numérique
+Lors de ce deuxième sprint, plusieurs choses ont pu être reportées: 
+- La vélocité de ce sprint qui est de **408 points** (pour l'instant, elle n'ont pas sur quoi s'initier).
+- Tous les membres étaient présent lors de ce sprint à l'exception de Florian.
+- 
 - Nous avons aussi réparti qui va s'occuper de quoi, comme la partie web et la partie électronique
 - Assemblage des premières maquets pour la partie modbile.
 
