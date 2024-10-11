@@ -47,7 +47,7 @@ tech, méthodes et dernières actus https://www.bocasay.com/fr/avantages-reactjs
 * Huzefa Chawre (2024), Top 10 Backend Frameworks in 2024. Consulté le 29 février 2024, à l'addresse https://www.turing.com/resources/backend-frameworks
 
 
-### 3. Base de données : mongoDB
+### 3. Base de données : MongoDB   
 
 
 Nous avons choisi MongoDB pour plusieurs raisons :
