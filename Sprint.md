@@ -30,7 +30,8 @@ Lors de notre premier sprint, nous avons abordé les sujets de base comme :
 **Lors de ce planning, nous avons redéfinit les priorités et points pour chaque élément du backlog, tout en définissant lesquelles allaient être réalisée pour ce sprint de deux semaines.**
 
 Certaines US ont été rajoutées à l'exemple de:
-
+* Formulaire de l'utilisateur
+* Maquette
 
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b)
 
