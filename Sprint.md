@@ -29,18 +29,17 @@ Lors de notre premier sprint, nous avons abordé les sujets de base comme :
 ## Sprint 2 | Planning Meeting:
 **Lors de ce planning, nous avons redéfinit les priorités et points pour chaque élément du backlog, tout en définissant lesquelles allaient être réalisée pour ce sprint de deux semaines.**
 
-Certaines US ont été rajoutées à l'exemple de:
+Certaines users stories ont aussi été rajoutées durant cette réunion à l'exemple de/du:
 * Formulaire de l'utilisateur
-* Maquette
+* Maquette du web
 
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b)
 
 Lors de ce deuxième sprint, plusieurs choses ont pu être reportées: 
 - La vélocité de ce sprint qui est de **408 points** (pour l'instant, elle n'ont pas sur quoi s'initier).
 - Tous les membres étaient présent lors de ce sprint à l'exception de Florian.
-- 
-- Nous avons aussi réparti qui va s'occuper de quoi, comme la partie web et la partie électronique
-- Assemblage des premières maquets pour la partie modbile.
+- Nous avons répartis qui allait faire quoi pour ce prochain sprint
+- Le point du détecteur pour détecter les voitures à été abordée, il y a encore une reflection sur le type de détecteur à prendre.
 
 ## C. Sprint Review:
 - Comment s'est passée la démo ?
