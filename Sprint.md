@@ -43,12 +43,7 @@ Lors de ce deuxième sprint, plusieurs choses ont pu être reportées:
 
 Pour finir, une réorganisation des epics pour les nommées et les attribuées ont été faite.
 
-## C. Sprint Review:
-- Comment s'est passée la démo ?
-- Impact sur la suite du projet.
+## Sprint Review:
 
-## D. Sprint Retrospective:
-- Comment le sprint s'est-il déroulé ?
-- Vélocité prévue et respectée ?
-- Qu'est-ce qui a bien marché ? Qu'est-ce qui doit être amélioré ?
+## Sprint Retrospective:
 
