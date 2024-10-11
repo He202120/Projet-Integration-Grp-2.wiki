@@ -47,5 +47,31 @@ tech, méthodes et dernières actus https://www.bocasay.com/fr/avantages-reactjs
 * Huzefa Chawre (2024), Top 10 Backend Frameworks in 2024. Consulté le 29 février 2024, à l'addresse https://www.turing.com/resources/backend-frameworks
 
 
-### 3. Base de données : MySQL
+### 3. Base de données : mongoDB
+
+
+Nous avons choisi MongoDB pour plusieurs raisons :
+
+### Niveau de performance :   
+
+* Plus rapides lors de l'exécution des requêtes grâce au fait qu'il stocke ses données dans la mémoire vive de l'hôte.      
+* Il est basé sur des documents et est utilisé pour stocker de grands volumes de données.   
+
+### Disponibilité et simplicité :
+
+* Bon système d'indexation qui facilite l'accès aux données.     
+* Offre une syntaxe d'utilisation simple qui est beaucoup plus facile à comprendre.   
+
+### Documentation :   
+
+* MongoDB offre une documentation précise.  
+
+### Flexibilité :   
+
+* Possède une architecture schématique dynamique qui fonctionne avec des données et un stockage non structurés.   
+* Dispose d'un modèle de base de données flexible qui s'adapte à des changements lors des évolutions du projet.   
+
+## comme sources   
+
+**WisdomInterface** https://fr.wisdominterface.com/blogs/comprendre-les-avantages-et-les-inconvenients-de-mongodb/   
 ### 4. Matériel électronique : Caméra
