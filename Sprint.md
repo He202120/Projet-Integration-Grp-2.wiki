@@ -36,7 +36,7 @@ Certaines users stories ont aussi été rajoutées durant cette réunion à l'ex
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b)
 
 Lors de ce deuxième sprint, plusieurs choses ont pu être reportées: 
-- La vélocité de ce sprint qui est de **408 points** (pour l'instant, elle n'ont pas sur quoi s'initier).
+- La vélocité de ce sprint qui est de **408 points** (pour l'instant, elle n'a pas sur quoi s'initier).
 - Tous les membres étaient présent lors de ce sprint à l'exception de Florian.
 - Nous avons répartis qui allait faire quoi pour ce prochain sprint
 - Le point du détecteur pour détecter les voitures à été abordée, il y a encore une reflection sur le type de détecteur à prendre.
