@@ -15,7 +15,8 @@ Tran Thi.T | Schuuka |  |
 ### Idée du projet :   
 Gestionnaire de parking où il faut pré-enregistrer sa plaque pour pouvoir entrer. Une caméra qui va lire la plaque d'immatriculation et laisser passer seulement les plaques enregistrées dans la base de données. Lorsque la porte s'ouvre, l'utilisateur reçoit l'endroit où il doit se garer.
 
-### Lien vers le résumé des activités
+### Lien vers le résumé des activités   
+https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint
 
 ### Lien vers l'application  
 
