@@ -2,7 +2,7 @@
 
 ## Technologies utilisées et justification
 
-### 1. Frontend : React
+## 1. Frontend : React
 
 ### Nous avons choisi d'utiliser React parce que…    
  
@@ -47,7 +47,7 @@ tech, méthodes et dernières actus https://www.bocasay.com/fr/avantages-reactjs
 * Huzefa Chawre (2024), Top 10 Backend Frameworks in 2024. Consulté le 29 février 2024, à l'addresse https://www.turing.com/resources/backend-frameworks
 
 
-### 3. Base de données : MongoDB   
+## 3. Base de données : MongoDB   
 
 
 Nous avons choisi MongoDB pour plusieurs raisons :
@@ -76,7 +76,7 @@ Nous avons choisi MongoDB pour plusieurs raisons :
 **WisdomInterface** https://fr.wisdominterface.com/blogs/comprendre-les-avantages-et-les-inconvenients-de-mongodb/   
 
 
-### React-bootstrap 
+## React-bootstrap 
 
 ### Pourquoi Utiliser React Bootstrap
 
@@ -106,4 +106,4 @@ Bien que React Bootstrap offre une sélection de composants prêts à l'emploi, 
 React Bootstrap bénéficie d'un écosystème actif de développeurs et de contributeurs, ce qui se traduit par une documentation complète, des mises à jour fréquentes et un support communautaire pour résoudre les problèmes et répondre aux questions des utilisateurs.
 
 
-### 4. Matériel électronique : Caméra
+## 4. Matériel électronique : Caméra
