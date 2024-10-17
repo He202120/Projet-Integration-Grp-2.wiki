@@ -42,8 +42,3 @@ Lors de ce deuxième sprint, plusieurs choses ont pu être reportées:
 - Le point du détecteur pour détecter les voitures à été abordée, il y a encore une reflection sur le type de détecteur à prendre.
 
 Pour finir, une réorganisation des epics a été faite pour les nommées et les attribuées.
-
-## Sprint Review:
-
-## Sprint Retrospective:
-
