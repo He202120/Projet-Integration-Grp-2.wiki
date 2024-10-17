@@ -3,7 +3,7 @@
 [1. Home](https://github.com/He202120/Projet-Integration-Grp-2/wiki)  
 
 [2. Client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client)
-   - [Description du client](#description-du-client)
+   - [Description du client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client#description-du-client)
    - [Description des utilisateurs cibles](#description-des-utilisateurs-cibles)
    - [Réunions client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client#liste-des-r%C3%A9unions-avec-le-client--questions--prises-de-notes)
 
