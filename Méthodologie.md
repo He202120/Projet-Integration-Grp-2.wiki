@@ -17,6 +17,7 @@ Le matériel a été confié à une personne afin d'éviter toute négligence. S
 - **Comment votre code est-il organisé ?**  
 
 - **Quel linter est utilisé ?**  
+Comme linter, nous avons utilisé ESLint.
 
 - **Quelles références ou paramétrages utilisez-vous pour votre code ?**  
 
@@ -24,9 +25,9 @@ Le matériel a été confié à une personne afin d'éviter toute négligence. S
 
 ## C. Utilisation de Git
 
-- **Comment votre git est-il utilisé ?**  
-
----
+- **Comment votre git est-il utilisé ?**   
+ 
+Oui, notre Git est utilisé pour pousser les différentes lignes de code implémentées.
 
 ## D. Planification des échanges dans le groupe
 
