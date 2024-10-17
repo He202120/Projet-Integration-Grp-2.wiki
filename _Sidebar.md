@@ -8,11 +8,11 @@
    - [Réunions client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client#liste-des-r%C3%A9unions-avec-le-client--questions--prises-de-notes)
 
 [3. Projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet)
-   - [Description textuelle](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#description-textuelle-)
-   - [Maquette](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#maquette-ou-sch%C3%A9ma-)
-   - [Objectif et valeur ajoutée](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#objectif-et-valeur-ajout%C3%A9e-)
-   - [Comparaison marché](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#comparaison-march%C3%A9-)
-   - [Liste de contrainte](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#liste-de-contrainte-)
+   - [Description textuelle](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet#description-textuelle-)
+   - [Maquette](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet#maquette-ou-sch%C3%A9ma-)
+   - [Objectif et valeur ajoutée](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet#objectif-et-valeur-ajout%C3%A9e-)
+   - [Comparaison marché](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet#comparaison-march%C3%A9-)
+   - [Liste de contrainte](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet#liste-de-contrainte-)
 
 [4. Backlog](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Backlog)  
    - [Backlog](https://github.com/users/He202120/projects/4)
