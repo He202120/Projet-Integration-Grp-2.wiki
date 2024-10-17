@@ -6,7 +6,7 @@ Le client pour le projet ParkSmart est une entreprise spécialisée dans la gest
 
 De plus, le client souhaite intégrer un système d’abonnement pour les utilisateurs de parkings réguliers. Ce système permettra aux conducteurs de s'abonner à des parkings spécifiques, leur offrant ainsi un accès privilégié et automatique basé sur leur plaque d’immatriculation. Cela permettrait non seulement de simplifier l'accès pour les abonnés, mais aussi de générer des revenus récurrents pour l'entreprise.
 
-Le client veut offrir ce système à diverses structures, telles que les centres commerciaux, les complexes d’appartements résidentiels, les entreprises et les administrations publiques, afin de leur permettre de mieux gérer les accès et d'améliorer l’expérience utilisateur pour leurs clients ou résidents.
+Dans le cadre d'une activité du cours de déontologie et RSE, nous avons parler avec des étudiants de marketing qui vont faire une enquête au près de nos cibles.
 
 ## Description des utilisateurs cibles
 
