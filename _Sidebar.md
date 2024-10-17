@@ -5,7 +5,7 @@
 [2. Client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client)
    - [Description du client](#description-du-client)
    - [Description des utilisateurs cibles](#description-des-utilisateurs-cibles)
-   - [Réunions client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/1.-Client#liste-des-r%C3%A9unions-avec-le-client--questions--prises-de-notes)
+   - [Réunions client](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Client#liste-des-r%C3%A9unions-avec-le-client--questions--prises-de-notes)
 
 [3. Projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Projet)
    - [Description textuelle](https://github.com/He202120/Projet-Integration-Grp-2/wiki/2.-Projet#description-textuelle-)
