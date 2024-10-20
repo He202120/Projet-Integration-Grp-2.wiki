@@ -24,10 +24,11 @@
    - [Sprint 2](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint#sprint-2--planning-meeting)
    - [Sprint 3](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint#sprint-3--planning-meeting)
 
-[7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)   
-    - [Frontend](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies##-1.--Frontend-:-React)
-  
-
+[7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)    
+   - [Frontend](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies#1-frontend--react)    
+   - [Backend](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies#2-backend)    
+   - [Base de données](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies#3-base-de-données--mongodb)    
+   - [Matériel électronique](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies#4-matériel-électronique--caméra)  
 
 [8. Méthodologie](https://github.com/He202120/Projet-Integration-Grp-2/wiki/M%C3%A9thodologie)   
 
