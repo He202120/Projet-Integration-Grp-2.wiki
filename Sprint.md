@@ -44,4 +44,4 @@ Lors de ce deuxième sprint, plusieurs choses ont pu être reportées:
 Pour finir, une réorganisation des epics a été faite pour les nommées et les attribuées.   
 
 ***
-## Sprint 1 | Planning Meeting:
+## Sprint 3 | Planning Meeting:
