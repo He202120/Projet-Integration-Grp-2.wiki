@@ -24,7 +24,9 @@
    - [Sprint 2](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint#sprint-2--planning-meeting)
    - [Sprint 3](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint#sprint-3--planning-meeting)
 
-[7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)  
+[7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)
+    - [Frontend (https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies## 1.--Frontend-:-React)  
+
 
 [8. Méthodologie](https://github.com/He202120/Projet-Integration-Grp-2/wiki/M%C3%A9thodologie)   
 
