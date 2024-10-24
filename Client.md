@@ -2,7 +2,7 @@
 
 ## Description du client
 
-Le client pour le projet ParkSmart est une entreprise spécialisée dans la gestion de parkings privés et publics. L'entrepreneur derrière cette entreprise cherche à moderniser et à automatiser les systèmes de contrôle d'accès aux parkings grâce à la reconnaissance automatique des plaques d'immatriculation (ALPR). Son objectif est de proposer une solution fluide et sécurisée qui améliore l'efficacité des flux de véhicules tout en réduisant les coûts opérationnels, en éliminant le besoin de tickets papier ou de personnel sur place.
+Le client pour le projet ParkSmart est une entreprise spécialisée dans la gestion de parkings privés et publics. L'entrepreneur derrière cette entreprise cherche à moderniser et à automatiser les systèmes de contrôle d'accès aux parkings grâce à la reconnaissance automatique des plaques d'immatriculation. Son objectif est de proposer une solution fluide et sécurisée qui améliore l'efficacité des flux de véhicules tout en réduisant les coûts opérationnels, en éliminant le besoin de tickets papier ou de personnel sur place.
 
 De plus, le client souhaite intégrer un système d’abonnement pour les utilisateurs de parkings réguliers. Ce système permettra aux conducteurs de s'abonner à des parkings spécifiques, leur offrant ainsi un accès privilégié et automatique basé sur leur plaque d’immatriculation. Cela permettrait non seulement de simplifier l'accès pour les abonnés, mais aussi de générer des revenus récurrents pour l'entreprise.
 
