@@ -41,7 +41,24 @@ Lors de ce deuxième sprint, plusieurs choses ont pu être reportées:
 - Nous avons répartis qui allait faire quoi pour ce prochain sprint
 - Le point du détecteur pour détecter les voitures à été abordée, il y a encore une reflection sur le type de détecteur à prendre.
 
-Pour finir, une réorganisation des epics a été faite pour les nommées et les attribuées.   
+Pour finir, une réorganisation des epics a été faite pour les nommées et les attribuées.
+
+### Sprint Review:(Jérôme)
+
+Pour notre sprint review du sprint 2, nous avons d'abord présenté l'avancement du projet au professeur. Nous lui avons montré :
+
+- Le site web développé pour le projet.
+- L'avancement du code de détection des plaques d'immatriculation, qui fonctionne mais présente encore quelques erreurs ; certains filtres doivent être modifiés pour améliorer la précision et éviter les erreurs.
+
+Ensuite, nous avons discuté avec le professeur des éléments que nous pourrions ajouter ou améliorer dans le projet. Voici les différentes idées qui ont été évoquées :
+
+- Prendre et utiliser des photos de parkings de la ville où nous souhaitons nous implanter pour prendre des exemples concrets.
+- Étudier la possibilité de mettre en place des abonnements, en évaluant les prix et les différents types d'abonnements, et en voyant si cela vaut la peine d'intégrer un système de paiement.
+- Mettre en place une fonctionnalité de mise à jour de la liste des clients du parking.
+- Ajuster les angles des caméras pour capturer les plaques sous un angle optimal.
+- Améliorer les filtres de détection des plaques pour augmenter la rapidité du système.
+- Fournir un résumé des données sur les voitures présentes, notamment la durée de stationnement.
+- Ajouter une alerte lorsque le parking est complet.
 
 ***
 ## Sprint 3 | Planning Meeting:  
