@@ -45,12 +45,12 @@ Pour finir, une réorganisation des epics a été faite pour les nommées et les
 
 ### Sprint Review:(Jérôme)
 
-Pour notre sprint review du sprint 2, nous avons d'abord présenté l'avancement du projet au professeur. Nous lui avons montré :
+**Pour notre sprint review du sprint 2, nous avons d'abord présenté l'avancement du projet au professeur. Nous lui avons montré :**
 
 - Le site web développé pour le projet.
 - L'avancement du code de détection des plaques d'immatriculation, qui fonctionne mais présente encore quelques erreurs ; certains filtres doivent être modifiés pour améliorer la précision et éviter les erreurs.
 
-Ensuite, nous avons discuté avec le professeur des éléments que nous pourrions ajouter ou améliorer dans le projet. Voici les différentes idées qui ont été évoquées :
+**Ensuite, nous avons discuté avec le professeur des éléments que nous pourrions ajouter ou améliorer dans le projet. Voici les différentes idées qui ont été évoquées :**
 
 - Prendre et utiliser des photos de parkings de la ville où nous souhaitons nous implanter pour prendre des exemples concrets.
 - Étudier la possibilité de mettre en place des abonnements, en évaluant les prix et les différents types d'abonnements, et en voyant si cela vaut la peine d'intégrer un système de paiement.
