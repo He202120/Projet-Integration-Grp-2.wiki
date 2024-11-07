@@ -1,6 +1,6 @@
 ### Réflexions et mesures mises en place dans le contexte du RGPD:  
 
-Dans le cadre d'une gestion de parking, scanner les plaques des véhicules pour vérifier leur correspondance avec une base de données relève bien d'un traitement de données personnelles. Voici les articles spécifiques du RGPD à prendre en compte :
+Dans le cadre du gestion de parking, scanner les plaques des véhicules pour vérifier leur correspondance avec la base de données relève bien d'un traitement de données personnelles. Voici les articles spécifiques du RGPD à prendre en compte :
 
 ## 1. Principe de légitimité du traitement (Article 6)
 
