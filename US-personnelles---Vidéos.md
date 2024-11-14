@@ -16,7 +16,8 @@
 - Liens vers les vidéos de démo de la US perso
 
 ### Dimitri Meeus:
-- [Liens les commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
+- [Liens des Commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
+- [Liens du Backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/25)
  - Système d'abonnement utilisateur
 ![image](https://github.com/user-attachments/assets/90917757-b377-495d-8207-71a513d4078d)
 - Création  d'une page frontend pour les utilisateurs afin de choisir un abonnement pour avoir accès aux Parking + route backend pour récupérer les données.
