@@ -61,7 +61,23 @@ Pour finir, une réorganisation des epics a été faite pour les nommées et les
 - Ajouter une alerte lorsque le parking est complet.
 
 ***
-## Sprint 3 | Planning Meeting:  
+## Sprint 3 | Planning Meeting:(Jérôme)
+
+Lors de ce planning, nous avons défini nos priorités pour ce 3ème sprint, chacune travaillant sur des points différents.
+Mais un des objectifs principaux était de rassembler les différents composants sur lesquels nous avons travaillé : le site web, le traitement d'image et l'électronique. Cela permet de commencer à interconnecter ces éléments pour avoir une base fonctionnelle de notre système.  
+
+![Sans titre](https://github.com/user-attachments/assets/2c679304-410c-466a-b83e-ea6bf2966c61)
+-La vélocité de ce sprint qui est de 433 points
+
+Voilà les différents points sur lesquels chacun a décidé de travailler pendant ce sprint :
+
+* Dimitri : la partie abonnement sur le site web.
+* Martin : la partie électronique avec la barrière.
+* Florian : la connexion de la DB avec le traitement de plaques.
+* Will : l'architecture des schémas (wiki).
+* Tonny : la partie électronique avec la détection de la voiture via un aimant.
+* Jérôme : le wiki et la partie monitoring du site web.
+* Greg : la partie sur la représentation des parkings via une carte.
 
 ## B. Daily Scrum Meeting:
 - **Comment avez-vous communiqué durant le sprint ?**  
