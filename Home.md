@@ -6,7 +6,7 @@ Charlier.M | He202120 |  |
 Meeus.D | HE202140 |  |
 Ciamala-K. G. | CiamalaKombeGreg |  |
 Zanmo.W | zawil-10 |  |
-Verkyndt.J | JeromeVerkyndt |  |   
+Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
 Scalais.F | Fscalais |  |  
 Tran Thi.T | Schuuka |  |  
 
