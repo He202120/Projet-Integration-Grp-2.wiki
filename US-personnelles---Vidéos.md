@@ -1,3 +1,7 @@
+### Jérôme Verkyndt:
+- [Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)
+- Liens vers les vidéos de démo de la US perso
+
 ### Indiquer la "US personnelle" de chaque étudiant :
 - Lien vers le backlog
 - Liens vers les vidéos de démo de la US perso
