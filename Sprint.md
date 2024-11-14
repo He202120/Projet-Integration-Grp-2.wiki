@@ -1,6 +1,6 @@
 # Script
 
-## Sprint 1 | Planning Meeting:
+## Sprint 1 | Planning Meeting (Martin):
 - Liste des US choisies, total de points (ou heures)
 - Aspects intéressants du déroulement, points de désaccord, etc.
 
@@ -26,7 +26,7 @@ Lors de notre premier sprint, nous avons abordé les sujets de base comme :
 
 ***
 
-## Sprint 2 | Planning Meeting:
+## Sprint 2 | Planning Meeting (Tony et Greg):
 **Lors de ce planning, nous avons redéfinit les priorités et points pour chaque élément du backlog, tout en définissant lesquelles allaient être réalisée pour ce sprint de deux semaines.**
 
 Certaines users stories ont aussi été rajoutées durant cette réunion à l'exemple de/du:
@@ -104,3 +104,4 @@ L'avancement général est positif, mais certains aspects, comme le traitement d
   - Avancer sur la mise en place de la carte interactive et sur le système d'abonnement.
   - Optimiser la gestion du backlog et la priorisation des tâches.
 
+### Sprint Review:(Florian)
