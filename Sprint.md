@@ -105,3 +105,19 @@ L'avancement général est positif, mais certains aspects, comme le traitement d
   - Optimiser la gestion du backlog et la priorisation des tâches.
 
 ### Sprint Review:(Florian)
+
+**Pour notre sprint review du sprint 3, nous avons d'abord présenté l'avancement du projet au professeur. Nous lui avons montré :**
+
+- Le backend et le frontend (système d'abonnement et carte interactive) du projet.
+- L'avancement de la partie électronique
+
+**Ensuite, nous avons discuté avec le professeur des éléments que nous pourrions ajouter ou améliorer dans le projet. Voici les différentes idées qui ont été évoquées :**
+
+- Prendre et utiliser des photos de parkings de la ville où nous souhaitons nous implanter pour prendre des exemples concrets.
+- Compléter les différents points du wiki manquant et remplir l'Excel du professeur.
+- Mettre en place une fonctionnalité de mise à jour de la liste des clients du parking.
+- Fournir un résumé des données sur les voitures présentes, notamment la durée de stationnement.
+- Ajouter une alerte lorsque le parking est complet.
+- Tout fusionner ensemble pour voir si ça fonctionne.
+
+***
