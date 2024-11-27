@@ -5,7 +5,7 @@ Nom | Pseudo Github | US personnelle décrite | US personnelle implémentée
 Charlier.M | He202120 |  |
 Meeus.D | HE202140 |  |
 Ciamala-K. G. | CiamalaKombeGreg |  |
-Zanmo.W | zawil-10 |  |  [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)
+Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
 Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
 Scalais.F | Fscalais |  |  
 Tran Thi.T | Schuuka |  |  
