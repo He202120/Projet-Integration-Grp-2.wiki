@@ -20,6 +20,10 @@
 - [Liens du Backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/25)
  - Système d'abonnement utilisateur
 ![image](https://github.com/user-attachments/assets/90917757-b377-495d-8207-71a513d4078d)
-- Création  d'une page frontend pour les utilisateurs afin de choisir un abonnement pour avoir accès aux Parking + route backend pour récupérer les données.
+- Création  d'une page frontend pour les utilisateurs afin de choisir un abonnement pour avoir accès aux Parking + route backend pour récupérer les données.   
+
+### Wilfried Zanmo 
+
+[Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)
 
 
