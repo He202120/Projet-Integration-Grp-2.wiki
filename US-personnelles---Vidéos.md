@@ -49,4 +49,22 @@ Schéma du système:
 
 ![image](https://github.com/user-attachments/assets/97229bf7-5ddb-4834-ada0-8e03311cd6fe)
 
+### US7 - [Etablir la connexion entre le pico et le logiciel de traitement](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81174411&issue=He202120%7CProjet-Integration-Grp-2%7C7)
 
+En tant que client d'un parking sécurisé,
+je souhaiterais une connexion entre mon système de detection électro-magnétique et mon logiciel de traitement de la plaque afin que la porte puisse s'ouvrir a distance.
+
+**Description:**
+L'administateur voudrait avoir un connexion distant entre son logiciel de traitement et le capteur de son portail. La mise en place de la connexion doit être asser simple pour pouvoir être appliqué à n'importe quel parking. La sécurité doit bien évidemment être appliqué pour éviter que n'importe qui ouvre le portail.
+
+**Critères d'acceptation:**  
+
+La connexion entre le capteur (pico) et la logiciel de traitement doit être sans latence
+La connexion doit être sécurisé pour éviter que n'importe qui puisse ouvrir le portail.
+La connexion doit pouvoir se faire depuis n'importe quel réseau distant pour avoir un accès sur tout les parkings depuis n'importe où.
+
+**Taches technique:**  
+
+La connexion entre le capteur (pico) et la logiciel de traitement.
+La connexion doit être sécurisé.
+La connexion doit pouvoir se faire depuis n'importe quel réseau distant.
