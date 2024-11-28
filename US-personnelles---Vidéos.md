@@ -54,7 +54,8 @@ Schéma du système:
 En tant que client d'un parking sécurisé,
 je souhaiterais une connexion entre mon système de detection électro-magnétique et mon logiciel de traitement de la plaque afin que la porte puisse s'ouvrir a distance.
 
-**Description:**
+**Description:**  
+
 L'administateur voudrait avoir un connexion distant entre son logiciel de traitement et le capteur de son portail. La mise en place de la connexion doit être asser simple pour pouvoir être appliqué à n'importe quel parking. La sécurité doit bien évidemment être appliqué pour éviter que n'importe qui ouvre le portail.
 
 **Critères d'acceptation:**  
@@ -68,3 +69,8 @@ La connexion doit pouvoir se faire depuis n'importe quel réseau distant pour av
 La connexion entre le capteur (pico) et la logiciel de traitement.
 La connexion doit être sécurisé.
 La connexion doit pouvoir se faire depuis n'importe quel réseau distant.
+
+### Maquette du projet
+J'ai aussi réalisé la maquette qui servira pour notre présentation :  
+![image](https://github.com/user-attachments/assets/1ada6e02-c3ed-4471-9f80-080d90d0f6a9)
+
