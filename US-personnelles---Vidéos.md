@@ -30,7 +30,7 @@
 
 Etant donné que les US autour ne sont pas asser grosses pour faire passer une US comme US perso j'ai décidé d'en réaliser 2 pour avoir un travail assez conséquent.
 
-### US13 -  
+### US33 -  [Code permettant de faire ouvrir la barrière](https://github.com/He202120/Projet-Integration-Grp-2/pull/33)
 
 En tant qu'administrateur, je voudrais un système de détection d'un véhicule afin de savoir si un véhicule se trouve devant la barrière.
 
