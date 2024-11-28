@@ -30,22 +30,22 @@
 
 Etant donné que les US autour ne sont pas asser grosses pour faire passer une US comme US perso j'ai décidé d'en réaliser 2 pour avoir un travail assez conséquent.
 
-### US13 - 
+### US13 -  
 
 En tant qu'administrateur, je voudrais un système de détection d'un véhicule afin de savoir si un véhicule se trouve devant la barrière.
 
-**Description:**
+**Description:**  
 L'administateur voudrait un système de détection, ici par électro-aimant, qui permet dans un premier temps, de savoir si un véhicule patiente devant la barrière. Et dans un second temps, de permettre de sécuriser notre système afin de savoir si la charge métallique est assez conséquente pour être un véhicule et non un vélo ou autre véhicule qui pourrait endommager notre détecteur.
 
-**Critère d’acceptation:**
+**Critère d’acceptation:**  
 Le système est fonctionnel avec n'importe quel type de véhicule motorisé, la détection se fait presque instantanément 
 
-**Taches Techniques:**
+**Taches Techniques:**  
 Détection de n'importe quel véhicule motorisé.
 Reception du signal presque instantané.
 Discretion du système pour éviter de le contourner.
 
-Schéma du système:
+Schéma du système:  
 
 ![image](https://github.com/user-attachments/assets/97229bf7-5ddb-4834-ada0-8e03311cd6fe)
 
