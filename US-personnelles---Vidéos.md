@@ -26,4 +26,22 @@
 
 [Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)
 
+## Charlier Martin
 
+Etant donné que les US autour ne sont pas asser grosses pour faire passer une US comme US perso j'ai décidé d'en réaliser 2 pour avoir un travail assez conséquent.
+
+### US13 - 
+
+En tant qu'administrateur, je voudrais un système de détection d'un véhicule afin de savoir si un véhicule se trouve devant la barrière.
+
+Description:
+L'administateur voudrait un système de détection, ici par électro-aimant, qui permet dans un premier temps, de savoir si un véhicule patiente devant la barrière. Et dans un second temps, de permettre de sécuriser notre système afin de savoir si la charge métallique est assez conséquente pour être un véhicule et non un vélo ou autre véhicule qui pourrait endommager notre détecteur.
+
+Critère d’acceptation:
+L’administrateur peut voir le nombre de voitures présentes dans le parking ainsi que des infos complémentaires sur chacune d’elles, comme l’heure d’arrivée. Il peut aussi trier la liste de ces voitures avec le nom du propriétaire, l'heure d'arrivée, etc
+
+Taches Techniques :
+
+Affichage de chaque voiture présente dans le parking dans une liste avec le numéro de plaque et les infos complémentaires du propriétaire.
+Un indicateur qui montre de combien le parking est rempli.
+Un bouton permettant de trier la liste des voitures.
