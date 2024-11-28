@@ -122,45 +122,43 @@ L'avancement général est positif, mais certains aspects, comme le traitement d
 
 ***
 
-## Sprint 3 | Planning Meeting:(Jérôme)
+## Sprint 4 | Planning Meeting:(Florian)
 
-Lors de ce planning, nous avons défini nos priorités pour ce 3ème sprint, chacune travaillant sur des points différents.
+Lors de ce planning, nous avons défini nos priorités pour ce 4ème sprint, chacune travaillant sur des points différents.
 Mais un des objectifs principaux était de rassembler les différents composants sur lesquels nous avons travaillé : le site web, le traitement d'image et l'électronique. Cela permet de commencer à interconnecter ces éléments pour avoir une base fonctionnelle de notre système.  
 
-![Sans titre](https://github.com/user-attachments/assets/2c679304-410c-466a-b83e-ea6bf2966c61)
--La vélocité de ce sprint qui est de 433 points
 
 Voilà les différents points sur lesquels chacun a décidé de travailler pendant ce sprint :
 
 * Dimitri : la partie abonnement sur le site web.
-* Martin : la partie électronique avec la barrière.
-* Florian : la connexion de la DB avec le traitement de plaques.
+* Martin : la connexion des différentes parties électroniques plus US perso.
+* Florian : la connexion de la DB avec le traitement de plaques et de la caméra avec le script.
 * Will : l'architecture des schémas (wiki).
 * Tonny : la partie électronique avec la détection de la voiture via un aimant.
-* Jérôme : le wiki et la partie monitoring du site web.
-* Greg : la partie sur la représentation des parkings via une carte.
+* Jérôme : le wiki et la partie monitoring du site web plus US perso.
+* Greg : la partie sur la représentation des parkings via une carte plus features.
 
 ## B. Daily Scrum Meeting:
 - **Comment avez-vous communiqué durant le sprint ?**  
-Nous avons  échangé autour de l'intégration de fonctionnalités comme l'ajout d'un QR code pour faciliter l'accès des clients à vélo. La communication s'est faite de manière collaborative et nous avons ajusté nos priorités en fonction des discussions.
+Nous avons communiqué sur discord pour résoudre différents problèmes et répondre à différentes questions. La communication dans le groupe est rapide et fluide.
 
 - **Avez-vous organisé des Daily Scrum Meetings ?**  
-Ces réunions nous ont permis de suivre les tâches de chacun, notamment les modifications sur le site, l'ajout de fonctionnalités backend et les discussions autour du matériel électronique.
+Les réunions de cette semaine se sont fait en petits groupes à différents moments de la semaine.
 
 ## C. Sprint Review:
 
 - **Impact sur la suite du projet:**  
-L'avancement général est positif, mais certains aspects, comme le traitement d'image, doivent encore être améliorés. Nous avons également évoqué l'intégration des fonctionnalités restantes, comme la carte interactive et le système d'abonnement pour les utilisateurs
+L'avancement général est positif, il nous reste à connecter ensemble quelques parties, à récupérer la sortie du script python pour le back et à se lancer dans le déploiement.
 
 ## D. Sprint Retrospective:
 - **Comment le sprint s'est-il déroulé ?**  
-  Le sprint s'est bien déroulé dans l'ensemble. Plusieurs fonctionnalités ont été développées, notamment sur la partie backend avec la mise à jour des données de la base de données .  
+  Le sprint s'est bien déroulé dans l'ensemble. Plusieurs fonctionnalités ont été développées, notamment sur la partie backend avec la mise à jour des données de la base de données . La partie électronique et maquette à bien avancée aussi. 
 
 - **Qu'est-ce qui a bien marché ? Qu'est-ce qui doit être amélioré ?**  
   Ce qui a bien marché :
   - La collaboration pour la mise à jour des données dans la base de données.
-  - Le travail sur l'électronique, avec la soudure du Raspberry et la préparation des composants.
+  - Le travail sur l'électronique et la maquette.
 
   Ce qui doit être amélioré :
-  - Avancer sur la mise en place de la carte interactive et sur le système d'abonnement.
+  - Le déploiement.
   - Optimiser la gestion du backlog et la priorisation des tâches.
