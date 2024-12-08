@@ -27,7 +27,7 @@ Comme linter, nous avons utilisé ESLint.
 
 - **Comment votre git est-il utilisé ?**   
  
-Oui, notre Git est utilisé pour pousser les différentes lignes de code implémentées.
+ notre Git est utilisé pour pousser les différentes lignes de code implémentées.
 
 ## D. Planification des échanges dans le groupe
 
