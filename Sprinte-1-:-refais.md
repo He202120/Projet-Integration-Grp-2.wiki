@@ -1,11 +1,11 @@
 # Sprint Planning Meeting
 **Date** : -  
-**Responsable du rapport** : -  
-**Présents** : -  
+**Responsable du compte-rendu** : -  
+**Participants** : -  
 
 - **Scrum Master** : -  
 - **Product Owner** : -  
-- **Team Members** : -  
+- **Membres de l'équipe** : -
 
 ## Liste des User Stories
 - **US** : Points notables  
