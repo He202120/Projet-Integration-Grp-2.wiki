@@ -1,6 +1,6 @@
 # Script
 
-## Sprint 1 | Planning Meeting (Martin):
+## Sprint 1 du 26 septembre 2024 au 10 octobre 2024 rédigé par (Martin):
 - Liste des US choisies, total de points (ou heures)
 - Aspects intéressants du déroulement, points de désaccord, etc.
 
