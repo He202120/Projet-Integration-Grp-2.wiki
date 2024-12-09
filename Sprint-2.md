@@ -15,7 +15,9 @@
 
 ## Détails
 - **Communication** : Nous avons échangé autour de l'intégration de fonctionnalités comme l'ajout d'un QR code pour faciliter l'accès des clients à vélo. La communication s'est faite de manière collaborative et nous avons ajusté nos priorités en fonction des discussions.
-- **Organisation des Daily Scrum Meetings** : Ces réunions nous ont permis de suivre les tâches de chacun, notamment les modifications sur le site, l'ajout de fonctionnalités backend et les discussions autour du matériel électronique.
+- **Organisation des Daily Scrum Meetings** : Ces réunions nous ont permis de suivre les tâches de chacun, notamment les modifications sur le site, l'ajout de fonctionnalités backend et les discussions autour du matériel électronique.    
+
+![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b)  
 
 ---   
 
