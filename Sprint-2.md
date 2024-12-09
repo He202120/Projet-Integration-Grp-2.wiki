@@ -41,17 +41,7 @@
 ## Conséquences sur les futures tâches
 - Révision du backlog et ajustement des priorités pour les prochains sprints.
 
----
-
-# Sprint Rétrospective
-**Responsable du compte-rendu** : TRAN THI Tony  
-**Date** : 08-10-2024  
-**Participants** : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
-
-- **Scrum Master** : CIAMALA Greg  
-- **Product Owner** : TRAN THI Tony  
-- **Team Members** : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
-
+---   
 ## Bilan global du sprint
 - **Vélocité estimée** : Non applicable.
 - **Vélocité réelle** : 433 points/semaine.
