@@ -33,7 +33,7 @@ Certaines users stories ont aussi été rajoutées durant cette réunion à l'ex
 * Formulaire de l'utilisateur
 * Maquette du web
 
-![Sans titre](https://github.com/user-attachments/assets/2c679304-410c-466a-b83e-ea6bf2966c61)
+## Liste des User Stories ([Voir Github Project](https://github.com/users/He202120/projects/4))  
 
 Lors de ce deuxième sprint, plusieurs choses ont pu être reportées: 
 - La vélocité de ce sprint qui est de **408 points** (pour l'instant, elle n'a pas sur quoi s'initier).
