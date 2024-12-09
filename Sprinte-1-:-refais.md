@@ -16,10 +16,9 @@
 ---
 
 # Daily Scrum Meeting
-**Date** : 30/09/2024  
-**Heure** : 11:45  
-**Responsable du rapport** : -  
-**Présents** : -  
+**Date** : -  
+**Responsable du compte-rendu** : -  
+**Participants** : -    
 
 - **Scrum Master** : -  
 - **Product Owner** : -  
@@ -32,47 +31,47 @@
 
 # Sprint Review
 **Date** : -  
-**Responsable du rapport** : -  
-**Présents** : -  
+**Responsable du compte-rendu** : -  
+**Participants** : -  
 
 - **Scrum Master** : -  
 - **Product Owner** : -  
 - **Team Members** : -  
 
-## Structure de la réunion
+## Points abordés lors de la réunion
 - -  
 
-## Démonstration
+## Démonstration des livrables
 - -  
 
-## Avis du client
+## Retours du client
 - -  
 
-## Requis pour la prochaine réunion
+## Prochaines étapes
 - -  
 
-## Impact sur la suite
+## Conséquences sur les futures tâches
 - -  
 
 ---
 
 # Sprint Rétrospective
 **Date** : -  
-**Responsable du rapport** : -  
-**Présents** : -  
+**Responsable du compte-rendu** : -  
+**Participants** : -  
 
 - **Scrum Master** : -  
 - **Product Owner** : -  
 - **Team Members** : -  
 
-## Déroulement global du sprint
+## Bilan global du sprint
 - -  
 
-## Ce qu'on n'a pas fait
+## Travaux non réalisés
 - -  
 
-## Points positifs
+## Points forts
 - -  
 
-## Retours individuels
+## Retours individuels des membres
 - -  
