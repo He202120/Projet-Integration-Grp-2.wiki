@@ -12,7 +12,7 @@ Voici la maquette de notre projet, qui consiste à une communication entre le ca
 Pour le site, voici un petit visuel de nos premières pensée pour le front-end pour la partie administrateur:  
 ![image](https://github.com/user-attachments/assets/e2d043bf-9673-4ae4-b106-eb365975bd68)  
 
-Voici une autre fonctionnalité pour notre page utilisateur, permettant de rechercher un parking en fonction du lieu où l'on se trouve.
+Voici une autre fonctionnalité pour notre page utilisateur, permettant de rechercher un parking en fonction du lieu où l'on se trouve.  
 ![image](https://github.com/user-attachments/assets/9b57a042-a7a2-43b5-af58-2b7e70ede274)
 
 ## Objectif et valeur ajoutée : 
