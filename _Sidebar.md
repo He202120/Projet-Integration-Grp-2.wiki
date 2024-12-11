@@ -23,8 +23,8 @@
    - [Sprint 1](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint#sprint-1--planning-meeting)
    - [Sprint 2](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-2)  
    - [Sprint 3](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-3)  
-   - [Sprint 4](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-3)   
-   -[Sprint 5]
+   - [Sprint 4](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-4)   
+   - [Sprint 5](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-5) 
 
 
 [7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)    
