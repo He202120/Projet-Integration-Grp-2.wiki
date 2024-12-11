@@ -3,15 +3,11 @@
 **Date** : 25-11-2024  au 14-11-2024    
 **Participants** : Tout les étudiants du groupe     
 
-- **Scrum Master** : Dimitri Meeus  
+- **Scrum Master** : Jérôme VERKYNDT   
 - **Product Owner** : TRAN THI Tony  
 - **Membres de l'équipe** : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
 
-## Liste des User Stories ([Voir Github Project](https://github.com/users/He202120/projects/4))
-
-## Sprint Poker   
-
----    
+## Liste des User Stories ([Voir Github Project](https://github.com/users/He202120/projects/4))   
 
 ## Détails
 - **Communication** : Nous avons échangé autour de l'intégration de fonctionnalités comme l'ajout d'un QR code pour faciliter l'accès des clients à vélo. La communication s'est faite de manière collaborative et nous avons ajusté nos priorités en fonction des discussions.
@@ -44,9 +40,8 @@
 - Révision du backlog et ajustement des priorités pour les prochains sprints.
 
 ---   
-## Bilan global du sprint
-- **Vélocité estimée** : Non applicable.
-- **Vélocité réelle** : 433 points/semaine.
+## Bilan global du sprint   
+- **Vélocité réelle** : 433 points/semaine.   
 
 ## Travaux non réalisés
 - Mise en place de la carte interactive.
