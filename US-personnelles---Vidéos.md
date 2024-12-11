@@ -11,6 +11,10 @@
 5. Explication technique détaillée du fonctionnement de la US
 6. Tests mis en place pour la US
 
+### Florian Scalais:
+-[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  
+-[Lien vers la vidéo de démo de l'US perso]
+
 ### Jérôme Verkyndt:
 - [Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)
 - Liens vers les vidéos de démo de la US perso
