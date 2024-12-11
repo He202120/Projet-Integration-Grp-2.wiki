@@ -1,7 +1,7 @@
-# Sprint Planning Meeting
-**Responsable du compte-rendu** : CIAMALA KOMBE Greg 
-**Date** : 11-10-2024 au 24-10-2024 
-**Participants** :  Tout les étudiants du groupe   
+# Sprint Planning Meeting    
+**Responsable du compte-rendu** : CIAMALA KOMBE Greg     
+**Date** : 11-10-2024 au 24-10-2024    
+**Participants** :  Tout les étudiants du groupe      
 
 - **Scrum Master** : CIAMALA KOMBE Greg    
 - **Product Owner** : TRAN THI Tony 
