@@ -13,7 +13,8 @@
 
 ## Sprint Poker
 - Lors de ce planning, nous avons redéfini les priorités et points pour chaque élément du backlog, tout en définissant lesquelles allaient être réalisées pour ce sprint de deux semaines.  
-- Une réorganisation des epics a été faite pour les nommer et les attribuer.  
+- Une réorganisation des epics a été faite pour les nommer et les attribuer.   
+![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b) 
 
 ---  
 ## Détails
