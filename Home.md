@@ -7,7 +7,7 @@ Meeus.D | HE202140 |  |
 Ciamala-K. G. | CiamalaKombeGreg | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10) | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10)
 Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
 Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
-Scalais.F | Fscalais |  |  
+Scalais.F | Fscalais | [Détection de plaque d'immatriculation ] (https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  |  
 Tran Thi.T | Schuuka |  |  
 
 ### Nom du projet : ParkSmart
