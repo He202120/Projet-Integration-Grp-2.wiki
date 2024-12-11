@@ -74,3 +74,8 @@ La connexion doit pouvoir se faire depuis n'importe quel réseau distant.
 J'ai aussi réalisé la maquette qui servira pour notre présentation :  
 ![image](https://github.com/user-attachments/assets/1ada6e02-c3ed-4471-9f80-080d90d0f6a9)
 
+## Ciamala Kombe Greg
+
+Lien vers US Perso Projet:
+
+Lien vers vidéo: [US PERSO](https://ephec.sharepoint.com/sites/2024ProjetdintgrationT3042-Groupe2/_layouts/15/stream.aspx?id=%2Fsites%2F2024ProjetdintgrationT3042-Groupe2%2FDocuments%20partages%2FG2-Parking%2FVidéos%20US%20persos%2FCiamalaKombeGreg_USPERSO%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eb5f150a5-41f5-425e-86cf-4ca70774eb3d)
