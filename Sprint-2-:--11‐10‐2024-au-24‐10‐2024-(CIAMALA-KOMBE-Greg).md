@@ -16,10 +16,10 @@
 - Une réorganisation des epics a été faite pour les nommer et les attribuer.   
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b) 
 
-### Daily Scrum Meeting   
+#  Daily Scrum Meeting   
 
 **Responsable du compte-rendu** : VERKYNDT Jérôme  
-**Date** : 19-10-2024     
+**Date** : 18-10-2024     
 **Participants** :   CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme      
 
 - **Scrum Master** : CIAMALA KOMBE Greg    
@@ -35,8 +35,8 @@ Nous avons réparti les tâches pour ce prochain sprint.
 Le point du détecteur de voiture a été abordé ; une réflexion est encore en cours sur le type de détecteur à utiliser.    
 
 ---
-### Sprint Review  
-Date : 23-10-2024  
+# Sprint Review  
+Date : 21-10-2024  
 **Responsable du compte-rendu** : CIAMALA KOMBE Greg         
 **Participants** :   CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme     
 
@@ -70,6 +70,14 @@ Date : 23-10-2024
 - Réorganisation et ajustement des priorités dans le backlog.  
 
 ---    
+# Sprint Rétrospective
+Responsable du compte-rendu : CIAMALA KOMBE Greg
+Date : 23-10-2024
+Participants : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme
+
+Scrum Master : SCALAIS Florian
+Product Owner : TRAN THI Tony
+Team Members : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, CIAMALA KOMBE Greg , VERKYNDT Jérôme
 
 ## Bilan global du sprint
 - **Vélocité estimée** :  
