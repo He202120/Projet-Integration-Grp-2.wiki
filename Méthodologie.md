@@ -53,4 +53,10 @@ Voici quelques exemples de choses que nous partagions sur notre canal textuel de
 * Nos premiers tests de caméras  
 ![image](https://github.com/user-attachments/assets/5c512f87-42ff-4015-bd0a-987db06e07db)
 * Quelques idées pour améliorer notre projet 
+![image](https://github.com/user-attachments/assets/2bb5f174-442f-4eb9-81bb-c6760c724236)
+* Nos maquettes de présentation (Attention artiste confirmé)
+![image](https://github.com/user-attachments/assets/79245199-0331-414c-9b72-c1e5ac17cc90)
+* Nos rendez-vous (au sujet de notre projet)
+![image](https://github.com/user-attachments/assets/7affa06c-346f-4d2c-ac16-6fc359814022)
+
 
