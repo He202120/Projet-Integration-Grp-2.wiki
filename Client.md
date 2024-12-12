@@ -1,6 +1,8 @@
 # Client
 
-## Description du client
+Etant donné nos multiples refus de différentes entreprises s'occupant de l'installation de portails pour les parkings, nous avons décidé de prendre le beau-père de Tony qui possède une entreprise avec un grand parking à côté et dont il a dû s'occuper de l'installation d'un portail. Il n'est évidemment pas le public cible idéal pour notre projet mais pourra largement plus nous conseigner que n'importe qui.
+
+## Description du client (semi-fictif)
 
 Le client pour le projet ParkSmart est une entreprise spécialisée dans la gestion de parkings privés et publics. L'entrepreneur derrière cette entreprise cherche à moderniser et à automatiser les systèmes de contrôle d'accès aux parkings grâce à la reconnaissance automatique des plaques d'immatriculation. Son objectif est de proposer une solution fluide et sécurisée qui améliore l'efficacité des flux de véhicules tout en réduisant les coûts opérationnels, en éliminant le besoin de tickets papier ou de personnel sur place.
 
