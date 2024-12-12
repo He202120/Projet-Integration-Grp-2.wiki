@@ -22,6 +22,49 @@ Le but de ParkSmart est d'automatiser la gestion des accès aux parkings grâce 
 
 L'interface est conçue pour être simple à utiliser, offrant une vue en temps réel des véhicules autorisés, et des rapports détaillés pour suivre les activités dans le parking.
 
+## Conception de la base de données (DB)
+
+Voilà le schéma de notre DB en mongoDB. Elle se compose des quatre tables suivantes : User, Admins, Parkings et Avis.
+
+[Db_parkSmart.pdf](https://github.com/user-attachments/files/18108074/Db_parkSmart.pdf)
+
+### Table des Utilisateurs
+
+name: Le nom de l'utilisateur  
+email: L'email de l'utilisateur  
+password: Le mot de passe de l'utilisateur  
+blocked: Indique si l'utilisateur est bloqué (boolean)  
+plate: La plaque d'immatriculation de la voiture de l'utilisateur  
+telephone: Le numéro de téléphone de l'utilisateur  
+parking: Le numéro du parking où l'utilisateur est présent (s'il y est actuellement)  
+subscription: L'abonnement de l'utilisateur 
+end_date: La date de fin de l'abonnement  
+entrance: La date d'entrée dans le parking  
+arrival: La date et l'heure d'entrée dans le parking  
+num_parking: Le numéro du parking où l'utilisateur est présent  
+createAt: La date de création du compte  
+updateAt: La date de la dernière modification du compte  
+
+### Table Parking
+
+name: Le nom du parking  
+
+telephone: Le numéro de téléphone du propriétaire du parking  
+longitude: La longitude des coordonnées du parking  
+latitude: La latitude des coordonnées du parking  
+places: Le nombre maximum de places dans le parking  
+completion: Le nombre de personnes actuellement garées dans le parking  
+num_parking: Le numéro d'identification (ID) du parking 
+ 
+
+### Tables des Avis 
+ 
+userId: L'identifiant de l'utilisateur (nom de l'utilisateur qui a laissé l'avis)  
+rating: La note attribuée, entre 0 et 5  
+comment: Le commentaire (l'avis laissé par l'utilisateur)  
+createdAt: La date à laquelle l'avis a été rédigé  
+
+
 ## Comparaison marché : 
 
 ## Liste de contrainte : 
