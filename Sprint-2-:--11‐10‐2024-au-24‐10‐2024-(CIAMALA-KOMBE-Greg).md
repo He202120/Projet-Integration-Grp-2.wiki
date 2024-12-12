@@ -7,7 +7,7 @@
 - **Product Owner** : TRAN THI Tony 
 - **Membres de l'équipe** :  CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
 
-## Liste des User Stories ([Lien vers le projet Github]((https://github.com/users/He202120/projects/4)))
+## Liste des User Stories ([Lien vers le projet Github](https://github.com/users/He202120/projects/4))
 - **US** : Formulaire de l'utilisateur  
 - **US** : Maquette du web  
 
@@ -16,32 +16,33 @@
 - Une réorganisation des epics a été faite pour les nommer et les attribuer.   
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b) 
 
-### Daily Scrum Meeting du 19-10-2024  
+### Daily Scrum Meeting   
 
-**Responsable du compte-rendu** : CIAMALA KOMBE Greg         
-**Participants** :  Tout les étudiants du groupe      
+**Responsable du compte-rendu** : VERKYNDT Jérôme  
+**Date** : 19-10-2024     
+**Participants** :   CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme      
 
 - **Scrum Master** : CIAMALA KOMBE Greg    
 - **Product Owner** : TRAN THI Tony 
-- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
+- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, CIAMALA KOMBE Greg  
 
 ### Points Notables   
 * fait le point avec le Product owner
 * discutions sur la structure du projet 
 ---  
 ## Détails
-- **Communication** : Nous avons réparti les tâches pour ce prochain sprint.  
-- **Organisation des Daily Scrum Meetings** : Le point du détecteur de voiture a été abordé ; une réflexion est encore en cours sur le type de détecteur à utiliser.  
+Nous avons réparti les tâches pour ce prochain sprint.    
+Le point du détecteur de voiture a été abordé ; une réflexion est encore en cours sur le type de détecteur à utiliser.    
 
 ---
 ### Sprint Review  
 Date : 23-10-2024  
 **Responsable du compte-rendu** : CIAMALA KOMBE Greg         
-**Participants** :  Tout les étudiants du groupe      
+**Participants** :   CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme     
 
-- **Scrum Master** : CIAMALA KOMBE Greg    
+- **Scrum Master** :  ZANMO Wilfried   
 - **Product Owner** : TRAN THI Tony 
-- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme   
+- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, CIAMALA KOMBE Greg, SCALAIS Florian, VERKYNDT Jérôme   
   
 ## Points abordés lors de la réunion
 - Présentation de l'avancement du projet au professeur.  
@@ -77,6 +78,9 @@ Date : 23-10-2024
 ## Points forts
 - Bonne réorganisation des epics et attribution des tâches.  
 
+## Améliorations à apporter
+- Affiner le choix du détecteur de voiture.  
+
 ## Retours individuels des membres
 * CIAMALA KOMBE Greg : Je suis satisfait de notre progression et des améliorations apportées.         
 * TRAN THI Tony : Les discussions ont été très constructives et nous avons une vision claire pour la suite.          
@@ -84,7 +88,4 @@ Date : 23-10-2024
 * MEEUS Dimitri : Le travail d'équipe a été excellent et nous avons bien avancé.      
 * ZANMO Wilfried : Ça m'a permis de faire un point sur ce sur quoi je dois m'attarder pour la fois suivante.       
 * SCALAIS Florian : Plutôt correct dans l'ensemble, nous avons bien progressé.    
-* VERKYNDT Jérôme : Je suis optimiste quant à la direction que prend notre projet.        
-
-## Améliorations à apporter
-- Affiner le choix du détecteur de voiture.  
+* VERKYNDT Jérôme : Je suis optimiste quant à la direction que prend notre projet. 
