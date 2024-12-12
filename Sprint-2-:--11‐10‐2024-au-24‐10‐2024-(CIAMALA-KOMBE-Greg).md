@@ -1,6 +1,6 @@
 # Sprint Planning Meeting    
 **Responsable du compte-rendu** : CIAMALA KOMBE Greg     
-**Date** : 11-10-2024 au 24-10-2024    
+**Date** : 11-10-2024  
 **Participants** :  Tout les étudiants du groupe      
 
 - **Scrum Master** : CIAMALA KOMBE Greg    
@@ -16,20 +16,40 @@
 - Une réorganisation des epics a été faite pour les nommer et les attribuer.   
 ![image](https://github.com/user-attachments/assets/ff131902-6132-473d-be64-856c31e91c3b) 
 
+### Daily Scrum Meeting du 19-10-2024  
+
+**Responsable du compte-rendu** : CIAMALA KOMBE Greg         
+**Participants** :  Tout les étudiants du groupe      
+
+- **Scrum Master** : CIAMALA KOMBE Greg    
+- **Product Owner** : TRAN THI Tony 
+- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme  
+
+### Points Notables   
+* fait le point avec le Product owner
+* discutions sur la structure du projet 
 ---  
 ## Détails
 - **Communication** : Nous avons réparti les tâches pour ce prochain sprint.  
 - **Organisation des Daily Scrum Meetings** : Le point du détecteur de voiture a été abordé ; une réflexion est encore en cours sur le type de détecteur à utiliser.  
 
 ---
+### Sprint Review  
+Date : 23-10-2024  
+**Responsable du compte-rendu** : CIAMALA KOMBE Greg         
+**Participants** :  Tout les étudiants du groupe      
 
+- **Scrum Master** : CIAMALA KOMBE Greg    
+- **Product Owner** : TRAN THI Tony 
+- **Team Members**  :  CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme   
+  
 ## Points abordés lors de la réunion
 - Présentation de l'avancement du projet au professeur.  
 - Site web développé pour le projet.  
 - Avancement du code de détection des plaques d'immatriculation, qui fonctionne mais présente encore quelques erreurs ; certains filtres doivent être modifiés pour améliorer la précision et éviter les erreurs.  
 
 ## Démonstration des livrables
-- Site web développé.  
+- affichage du menu pour enregistrer les utilisateurs.    
 - Fonctionnalité de détection des plaques (avec erreurs à corriger).  
 
 ## Retours du client
@@ -54,14 +74,17 @@
 - **Vélocité estimée** :  
 - **Vélocité réelle** : 408 points (la vélocité n'a pas encore été entièrement stabilisée).  
 
-## Travaux non réalisés
--  
-
 ## Points forts
 - Bonne réorganisation des epics et attribution des tâches.  
 
 ## Retours individuels des membres
--  
+* CIAMALA KOMBE Greg : Je suis satisfait de notre progression et des améliorations apportées.         
+* TRAN THI Tony : Les discussions ont été très constructives et nous avons une vision claire pour la suite.          
+* CHARLIER Martin : Je suis content de notre collaboration et de l'avancement du projet.     
+* MEEUS Dimitri : Le travail d'équipe a été excellent et nous avons bien avancé.      
+* ZANMO Wilfried : Ça m'a permis de faire un point sur ce sur quoi je dois m'attarder pour la fois suivante.       
+* SCALAIS Florian : Plutôt correct dans l'ensemble, nous avons bien progressé.    
+* VERKYNDT Jérôme : Je suis optimiste quant à la direction que prend notre projet.        
 
 ## Améliorations à apporter
 - Affiner le choix du détecteur de voiture.  
