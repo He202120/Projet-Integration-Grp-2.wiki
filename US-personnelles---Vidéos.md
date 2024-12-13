@@ -84,3 +84,11 @@ J'ai aussi réalisé la maquette qui servira pour notre présentation :
 Lien vers US Perso Projet: [DESCRIPTION US](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10)
 
 Lien vers vidéo: [US PERSO](https://ephec.sharepoint.com/sites/2024ProjetdintgrationT3042-Groupe2/_layouts/15/stream.aspx?id=%2Fsites%2F2024ProjetdintgrationT3042-Groupe2%2FDocuments%20partages%2FG2-Parking%2FVidéos%20US%20persos%2FCiamalaKombeGreg_USPERSO%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Eb5f150a5-41f5-425e-86cf-4ca70774eb3d)
+
+Commit 1: [Initialisation](https://github.com/He202120/Projet-Integration-Grp-2/commit/528f8903b11713f67d454aede0f4c1054f9c5a06)
+
+Commit 2: [Affichage](https://github.com/He202120/Projet-Integration-Grp-2/commit/ade36df866e12c8ed33e70f570d55e1de772933c)
+ 
+Commit 3: [Markers](https://github.com/He202120/Projet-Integration-Grp-2/commit/f73ead5cb853a7f94a3c9e659d51aeb510d8a87d)
+
+Commit 4: [Finalisation](https://github.com/He202120/Projet-Integration-Grp-2/commit/936b65dfd60cf88333610a780f2e3c2ccb532cce)
