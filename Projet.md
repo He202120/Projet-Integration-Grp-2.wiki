@@ -20,6 +20,7 @@ Le but de ParkSmart est d'automatiser la gestion des accès aux parkings grâce 
 
 L'interface est conçue pour être simple à utiliser, offrant une vue en temps réel des véhicules autorisés, et des rapports détaillés pour suivre les activités dans le parking.
 
+
 ## Comparaison marché : 
 
 ## Liste de contrainte : 
