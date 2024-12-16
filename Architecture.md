@@ -8,12 +8,12 @@ Le système sera également capable d'intégrer des capteurs IoT pour surveiller
 ## Maquette ou schéma : 
 Voici la maquette de notre projet, qui consiste à une communication entre le capteur vers le rasberry pico, qui lui même envoie la détection à notre server. Le server va alors prendre une photo à l'aide de la caméra et va vérifier si la plaque est déjà enregistrée dans la base de donnèes, si oui la porte s'ouvre,si non elle reste fermée.  
 
+![image](https://github.com/user-attachments/assets/8ca213c2-5005-407a-8bf0-a7a80f42ef89)  
+
+
 Voici la structure de notre api via le fichier swagger généré :  
 
 ![image](https://github.com/user-attachments/assets/c71a368d-24a0-42dc-b3f2-d5f2f11ccfa5)  
-
-
-![image](https://github.com/user-attachments/assets/8ca213c2-5005-407a-8bf0-a7a80f42ef89)  
 
 Voici la maquette de notre schéma élèctronique pour le capteur magnétique :  
 
