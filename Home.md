@@ -3,7 +3,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personnelle implémentée 
 --- | ------------- | ----------------------- | ------------------------- 
 Charlier.M | He202120 | [Implémentation du pico + backend](https://www.youtube.com/watch?v=AzvsJNO8gVM&t=494s) |
-Meeus.D | HE202140 | [Ajout interface Abonnement parking](https://www.youtube.com/watch?v=YKLbokqCSUg) | 
+Meeus.D | HE202140 | [Ajout interface Abonnement parking](https://www.youtube.com/watch?v=YKLbokqCSUg) | [US perso Administrateur](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270432&issue=He202120%7CProjet-Integration-Grp-2%7C42)|
 Ciamala-K. G. | CiamalaKombeGreg | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10) | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10)
 Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
 Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
