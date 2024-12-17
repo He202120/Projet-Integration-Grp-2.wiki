@@ -16,7 +16,6 @@ Le matériel a été confié à une personne afin d'éviter toute négligence. S
 ## B. Organisation du code
 
 - **Comment votre code est-il organisé ?**  
-séparation en deux branche, pico pour tout ce qui est électronique et master pour tout ce qui touche dev back end et frontend qu'on merge à la fin du projet quand il faut lié les deux parties.
 
 - **Quel linter est utilisé ?**  
 Comme linter, nous avons utilisé ESLint.
@@ -32,7 +31,7 @@ Comme linter, nous avons utilisé ESLint.
 Nous avons créé différentes branches, dont les principales sont master et pico.   
 
 Master est la branche principale dans laquelle nous fusionnons tout le code relatif au développement du site web.   
-Pico est la branche principale où nous hébergeons tout ce qui concerne la partie électronique de notre projet.    
+Pico est la branche principale où nous hébergeons tout ce qui concerne la partie électronique de notre projet. Les deux branches mergeront à la fin du projet pour lorsque les code seront lié  pour formé un tout.   
 
 ## D. Planification des échanges dans le groupe
 
