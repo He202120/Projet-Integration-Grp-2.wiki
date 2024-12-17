@@ -22,7 +22,9 @@
 ### Dimitri Meeus:
 - [Liens de la vidéo US perso](https://www.youtube.com/watch?v=YKLbokqCSUg)
 - [Liens des Commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
-- [Liens du Backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/25)
+- Liens du Backlog (US séparé en deux partie):
+[US perso Administrateur](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270432&issue=He202120%7CProjet-Integration-Grp-2%7C42)
+[US perso User](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270104&issue=He202120%7CProjet-Integration-Grp-2%7C43)
 
 ### Wilfried Zanmo 
 
