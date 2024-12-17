@@ -16,6 +16,7 @@ Le matériel a été confié à une personne afin d'éviter toute négligence. S
 ## B. Organisation du code
 
 - **Comment votre code est-il organisé ?**  
+séparation en deux branche, pico pour tout ce qui est électronique et master pour tout ce qui touche dev back end et frontend qu'on merge à la fin du projet quand il faut lié les deux parties.
 
 - **Quel linter est utilisé ?**  
 Comme linter, nous avons utilisé ESLint.
