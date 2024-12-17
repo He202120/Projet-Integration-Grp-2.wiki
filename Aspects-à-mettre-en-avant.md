@@ -1,6 +1,5 @@
 Points à valoriser dans le projet : originalité, complexité, fierté de l'équipe.  
-  
-### Intégration de python dans un projet contenant du back et du front.  
+ 
   
 ### Intégration de composant électronique dans un projet :   
 "Un aspect central de mon projet est l'intégration de composants électroniques pour capturer des données du monde réel. J'ai utilisé un Raspberry Pi comme unité centrale pour interagir avec différents capteurs. Par exemple, la caméra connectée au Raspberry Pi est utilisée pour capturer des images de plaques d'immatriculation.
