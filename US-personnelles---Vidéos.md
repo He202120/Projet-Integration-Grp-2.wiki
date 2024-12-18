@@ -47,7 +47,69 @@ Voici le lien vers ma vidéo de présentation:
 
 ### Wilfried Zanmo 
 
-[Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)
+[Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)  
+
+# Epic: Gestion des commentaires des utilisateurs
+
+## Description
+Cette épique concerne les fonctionnalités permettant aux utilisateurs d'ajouter et de consulter des commentaires, ainsi que la gestion de ces avis par les administrateurs.
+
+---
+
+## User Stories
+
+### US 1: Ajout de commentaire par l'utilisateur
+**En tant que** utilisateur,  
+**Je veux** ajouter un commentaire sur une réservation terminée ou un emplacement spécifique,  
+**Afin de** partager mon expérience ou mon opinion.
+
+#### Critères d'acceptation
+- L'utilisateur peut soumettre un commentaire sur une réservation terminée ou un emplacement spécifique.
+- Le commentaire doit inclure un champ de texte contenant entre 20 et 500 caractères.
+- Après soumission, la page des avis est rafraîchie, et le commentaire de l'utilisateur apparaît immédiatement en dessous.
+
+---
+
+### US 2: Affichage des commentaires
+**En tant que** utilisateur,  
+**Je veux** consulter les commentaires approuvés sur un emplacement de parking,  
+**Afin de** obtenir des retours d'autres utilisateurs.
+
+#### Critères d'acceptation
+- Tous les utilisateurs peuvent consulter les commentaires approuvés.
+- Les commentaires sont affichés par ordre chronologique décroissant, du plus récent au plus ancien.
+- Chaque commentaire affiche les informations suivantes : nom de l'utilisateur, date, texte du commentaire, et note attribuée.
+
+---
+
+### US 3: Modification des commentaires
+**En tant que** utilisateur,  
+**Je veux** que mon commentaire soit définitif une fois soumis,  
+**Afin de** garantir l'authenticité des avis.
+
+#### Critères d'acceptation
+- Une fois soumis, le commentaire ne peut plus être modifié par l'utilisateur.
+- L'administrateur a la possibilité de supprimer les commentaires.
+
+---
+
+### US 4: Gestion des commentaires par l'administrateur
+**En tant que** administrateur,  
+**Je veux** gérer les commentaires soumis par les utilisateurs,  
+**Afin de** modérer les avis et maintenir leur pertinence.
+
+#### Critères d'acceptation
+- L'administrateur peut consulter tous les commentaires, y compris ceux en attente d'approbation.
+- L'administrateur peut supprimer un commentaire.
+- Une barre de recherche permet de rechercher des commentaires en fonction de leur note.
+- Un graphique affiche une colonne pour chaque note (de 1 à 5), se remplissant dynamiquement en fonction des avis présents.
+- La moyenne globale des avis (sur 5) est affichée.
+
+---
+
+## Priorité
+Cette épique est prioritaire pour améliorer l'expérience utilisateur et permettre une gestion efficace des commentaires.
+
 
 ## Charlier Martin
 
