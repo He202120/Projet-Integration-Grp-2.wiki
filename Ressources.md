@@ -7,3 +7,4 @@ Utilisation YOLO. Consulté le 15/10/2024 de https://pjreddie.com/darknet/yolo/
 Utilisation OpenCV. Consulté le 09/10/2024 de https://opencv.org/  
 Utilisation React. Consulté le 25/10/2024 de https://reactjs.org/docs/getting-started.html 
 Utilisation ReduxToolkit. consulté le 02/10/2024 de https://redux-toolkit.js.org/ 
+Utilisation OVHCloud pour loué le VPS. consulté le 01/10/24 de https://www.ovh.com/
