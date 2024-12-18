@@ -28,7 +28,7 @@ Voici le lien de mon US dans les backlogs. Vous pouvez y retrouver sa descriptio
 Voici le lien vers ma vidéo de présentation:
 - Liens vers les vidéos de démo de la US perso
 
-### TRAN THI Tony : 
+## TRAN THI Tony : 
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/46)
 -[Lien vers la vidéo de démo de l'US perso]
 
