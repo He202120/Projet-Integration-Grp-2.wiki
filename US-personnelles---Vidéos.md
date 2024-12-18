@@ -40,13 +40,13 @@ Je me suis occupé de l’hébergement de l’application en utilisant un VPS. P
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/46)      
 -[Lien vers la vidéo de démo de l'US perso](https://youtu.be/i5R9lp9MVRc)
 
-### Dimitri Meeus:
+## Dimitri Meeus:
 - [Liens de la vidéo US perso](https://www.youtube.com/watch?v=YKLbokqCSUg)
 - [Liens des Commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
-- Liens du Backlog (US séparé en deux partie) :
+### Liens du Backlog (US séparé en deux partie) :
 - [US perso Administrateur](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270432&issue=He202120%7CProjet-Integration-Grp-2%7C42)
 - [US perso User](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270104&issue=He202120%7CProjet-Integration-Grp-2%7C43)
-- Commits : 
+### Commits : 
 - [mise à jour model](https://github.com/He202120/Projet-Integration-Grp-2/commit/31466563cc50eeaa92be9c18b8191df078a8769a)
 - [page admin et page user](https://github.com/He202120/Projet-Integration-Grp-2/commit/fc32f93a31be1eca101cd0d10b5a7482790b09d9)
 - [ajout admin liste subscription](https://github.com/He202120/Projet-Integration-Grp-2/commit/4684d839c9dd7f4909013b7ae75664efe3097527#diff-62ebd7901513b1a1cfdfbf84ccbace3466481fb231cf9a70e00d73c16d7b4cc6)
