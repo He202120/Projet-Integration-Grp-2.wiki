@@ -6,7 +6,7 @@ Charlier.M | He202120 | [Implémentation du pico + backend](https://www.youtube.
 Meeus.D | HE202140 | [Ajout interface Abonnement parking](https://www.youtube.com/watch?v=YKLbokqCSUg) | [US perso Administrateur](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270432&issue=He202120%7CProjet-Integration-Grp-2%7C42), [US perso User](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=91270104&issue=He202120%7CProjet-Integration-Grp-2%7C43)|
 Ciamala-K. G. | CiamalaKombeGreg | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10) | [Carte d'accès parking](https://github.com/users/He202120/projects/4/views/1?pane=issue&itemId=81172683&issue=He202120%7CProjet-Integration-Grp-2%7C10)
 Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
-Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
+Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)    
 Scalais.F | Fscalais | [Détection de plaque d'immatriculation](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  |  
 Tran Thi.T | Schuuka | [Hébergement sur vps](https://github.com/He202120/Projet-Integration-Grp-2/issues/46) |  
 
