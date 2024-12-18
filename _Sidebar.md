@@ -51,12 +51,10 @@
 
 [16. Aspects à mettre en avant](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Aspects-%C3%A0-mettre-en-avant)  
 
-[17. Manuel d'installation](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Manuel-d'installation)   
+[17. Ressources](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Ressources)  
 
-[18. Ressources](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Ressources)  
+[18. Résumés personnels](https://github.com/He202120/Projet-Integration-Grp-2/wiki/R%C3%A9sum%C3%A9s-personnels)   
 
-[19. Résumés personnels](https://github.com/He202120/Projet-Integration-Grp-2/wiki/R%C3%A9sum%C3%A9s-personnels)   
+[19. US personnelles + Vidéos](https://github.com/He202120/Projet-Integration-Grp-2/wiki/US-personnelles---Vid%C3%A9os)   
 
-[20. US personnelles + Vidéos](https://github.com/He202120/Projet-Integration-Grp-2/wiki/US-personnelles---Vid%C3%A9os)   
-
-[21. Vidéo et Screenshots du projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Vid%C3%A9o-et-Screenshots-du-projet)  
+[20. Vidéo et Screenshots du projet](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Vid%C3%A9o-et-Screenshots-du-projet)  
