@@ -11,7 +11,9 @@
 5. Explication technique détaillée du fonctionnement de la US
 6. Tests mis en place pour la US
 
-### Florian Scalais:
+## Florian Scalais:
+### US perso  
+Mon US perso est la détection de plaque d'immatriculation à partir de la caméra qui est un script python utilisant easyOCR pour la détection de caractère depuis une image et openCV utilisé pour la détection de la plaque d'immatriculation depuis l'image. Lorsque la voiture passe sur l'électro-aimant, un signal est envoyé depuis le rasberry vers le script qui lance le script python. Le script va vérifier grâce à une route API si la plaque détecté est enregistrée dans la base de donnée, si oui alors le script envoie au rasberry d'ouvrir la porte pour laisser passer la voiture. L'API envoie en même temps des données à la DB tels que la date d'arrivée et l'id du parking. Par manque de matériel la logique de sortie d'une voiture a été adaptée en conséquence : si une plaque de voiture qui est détecté est déjà dans un parking alors cela veut dire qu'elle sort donc la voiture perd sa date d'arrivée et perd son id de parking et ajoute une date de sortie.  
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  
 -[Lien vers la vidéo démo de l'US]
 
