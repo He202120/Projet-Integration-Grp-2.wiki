@@ -50,7 +50,7 @@ Je me suis occupé de l’hébergement de l’application en utilisant un VPS. P
 l'Administrateur dois pouvoir à tout moment créer un abonnement, modifié son prix et pouvoir le supprimer sur une page administrateur dédié à cela.
 l'Utilisateur dois pouvoir voire sur une page dédier, son abonnement actuel, jusqu'à quel date il est valide et pouvoir sélectionner s'il le souhaite un autre abonnement disponible à tout moment.
 
-Une meilleur description, plus complète se trouve dans le backlog ´´US perso User´´ et ´´US perso Administrateur´´
+Une meilleur description, plus complète se trouve dans le backlog que vous pouvez voir via le liens `US perso User` et `US perso Administrateur`
 - [Liens de la vidéo US perso](https://www.youtube.com/watch?v=YKLbokqCSUg)
 - [Liens des Commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
 ### Liens du Backlog (US séparé en deux partie) :
