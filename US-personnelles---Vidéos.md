@@ -103,7 +103,10 @@ Cette épique concerne les fonctionnalités permettant aux utilisateurs d'ajoute
 - L'administrateur peut supprimer un commentaire.
 - Une barre de recherche permet de rechercher des commentaires en fonction de leur note.
 - Un graphique affiche une colonne pour chaque note (de 1 à 5), se remplissant dynamiquement en fonction des avis présents.
-- La moyenne globale des avis (sur 5) est affichée.
+- La moyenne globale des avis (sur 5) est affichée.  
+
+![image](https://github.com/user-attachments/assets/a0fe7478-3cd1-4e3f-a777-2a2d5765da47)
+
 
 ---
 
