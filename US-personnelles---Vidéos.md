@@ -34,7 +34,10 @@ Voici le lien vers ma vidéo de présentation:
 - [Lien backlog des test unit de l'us ](https://github.com/He202120/Projet-Integration-Grp-2/issues/47)
 
 ## TRAN THI Tony : 
--[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/46)
+
+Je me suis occupé de l’hébergement de l’application en utilisant un VPS. Pour simplifier, j’ai organisé tout le projet avec Docker : un conteneur Nginx pour le frontend (les fichiers dist sont copiés dedans), un conteneur pour le backend en local, et le tout connecté à un cluster MongoDB distant. Le frontend est servi en HTTPS sur le port 443, mais pour l'instant c'est toujours en selfsigned. J’ai aussi configuré les ports au niveau du VPS et je me suis assuré que Docker s’occupe du réseau interne entre les conteneurs. Je peux rapidement relancer, mettre à jour et maintenir l’application.
+
+-[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/46)      
 -[Lien vers la vidéo de démo de l'US perso]
 
 ### Dimitri Meeus:
