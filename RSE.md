@@ -26,3 +26,6 @@ Notre projet s’inscrit pleinement dans plusieurs ODD définis par l’ONU, gr�
 ## ODD 8 : Travail décent et croissance économique
 
 - Notre solution stimule le secteur de la mobilité urbaine, tout en offrant des opportunités de croissance économique via des services numériques et des options d’abonnement.  
+
+## ODD 10 : Réduire les inégalités
+- Notre application web est inclusive et garantit à tout le monde l’accessibilité des parkings, il y a donc un tracking des places handicapés sur notre carte interactive permettant de savoir dans quel parking il y en a et si ces places sont disponibles. 
