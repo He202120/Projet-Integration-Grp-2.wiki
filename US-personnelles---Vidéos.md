@@ -37,7 +37,7 @@ Etant donné que les US autour ne sont pas asser grosses pour faire passer une U
 ### US33 -  [Code permettant de faire ouvrir la barrière](https://github.com/He202120/Projet-Integration-Grp-2/pull/33)
 
 Vidéo présentation de l'US : [ici](https://www.youtube.com/watch?v=rzF_PX5QkYs)  
-Vidéo présentation de ma seconde US : [ici](https://youtu.be/rzF_PX5QkYs)  
+Vidéo présentation de ma seconde US : [ici](https://youtu.be/kwGSHtmNbqo)  
 
 En tant qu'administrateur, je voudrais un système de détection d'un véhicule afin de savoir si un véhicule se trouve devant la barrière.
 
