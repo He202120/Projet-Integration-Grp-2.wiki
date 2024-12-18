@@ -71,23 +71,25 @@ Date : 21-10-2024
 
 ---    
 # Sprint Rétrospective
-Responsable du compte-rendu : CIAMALA KOMBE Greg
-Date : 23-10-2024
-Participants : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme
+* Responsable du compte-rendu : CIAMALA KOMBE Greg
+* Date : 23-10-2024
+* Participants : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, SCALAIS Florian, VERKYNDT Jérôme
 
-Scrum Master : SCALAIS Florian
-Product Owner : TRAN THI Tony
-Team Members : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, CIAMALA KOMBE Greg , VERKYNDT Jérôme
+* Scrum Master : SCALAIS Florian
+* Product Owner : TRAN THI Tony
+* Team Members : CIAMALA KOMBE Greg, TRAN THI Tony, CHARLIER Martin, MEEUS Dimitri, ZANMO Wilfried, CIAMALA KOMBE Greg , VERKYNDT Jérôme
 
 ## Bilan global du sprint
-- **Vélocité estimée** :  
-- **Vélocité réelle** : 408 points (la vélocité n'a pas encore été entièrement stabilisée).  
+- **Vélocité estimée** : 400 points
+- **Vélocité réelle** : 358 points (la vélocité n'a pas encore été entièrement stabilisée).  
 
 ## Points forts
-- Bonne réorganisation des epics et attribution des tâches.  
+- Bonne réorganisation des epics et attribution des tâches. 
+- réunion discord régulière 
 
 ## Améliorations à apporter
 - Affiner le choix du détecteur de voiture.  
+- Réflexion de la communication db et pico à revoir.
 
 ## Retours individuels des membres
 * CIAMALA KOMBE Greg : Je suis satisfait de notre progression et des améliorations apportées.         
