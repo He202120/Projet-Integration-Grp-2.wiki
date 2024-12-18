@@ -45,3 +45,8 @@ Les clients disposent de droits sur leurs données personnelles :
 ## 7. Analyse d’impact sur la protection des données (Article 35)
 
 L’article 35 du RGPD stipule qu’une **analyse d’impact sur la protection des données** (AIPD) peut être nécessaire lorsque le traitement présente un risque élevé pour les droits et libertés des personnes. Le traitement des plaques d'immatriculation pourrait nécessiter une telle analyse si l'impact sur la vie privée des utilisateurs est jugé significatif.
+
+
+## 7. Pas Encore Implémenter
+
+- Mise en place d'une interface sur le site web pour accepter ou refuser les cookies et pouvoir gérer ceux qu'on souhaite sélectionné ou non
