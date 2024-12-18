@@ -47,7 +47,7 @@ Je me suis occupé de l’hébergement de l’application en utilisant un VPS. P
 
 ## Dimitri Meeus:
 ### Description:
-l'Administrateur dois pouvoir à tout moment créer un abonnement, modifié son prix et pouvoir le supprimer sur une page administrateur dédié à cela.
+> l'Administrateur dois pouvoir à tout moment créer un abonnement, modifié son prix et pouvoir le supprimer sur une page administrateur dédié à cela.
 l'Utilisateur dois pouvoir voire sur une page dédier, son abonnement actuel, jusqu'à quel date il est valide et pouvoir sélectionner s'il le souhaite un autre abonnement disponible à tout moment.
 
 Une meilleur description, plus complète se trouve dans le backlog que vous pouvez voir via le liens `US perso User` et `US perso Administrateur`
