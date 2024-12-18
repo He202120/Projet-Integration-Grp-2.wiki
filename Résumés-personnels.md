@@ -9,12 +9,12 @@
 
 ---
 
-### Étudiant 2
-- **Rôle** : 
-- **Contributions** : 
-- **Temps de travail** : 
-- **Apprentissages** : 
-- **Appréciations** : 
+### TRAN THI Tony
+- **Rôle** : Assistant électronique, set up vps, product owner
+- **Contributions** : partie électronique, création US&TT
+- **Temps de travail** : 150H
+- **Apprentissages** : admin & docker, pico w/raspberry
+- **Appréciations** : la coordination et l'organisation du travail ainsi que l'ambiance au sein du groupe
 
 ---
 
