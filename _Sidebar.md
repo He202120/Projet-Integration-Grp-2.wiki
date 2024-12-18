@@ -24,7 +24,7 @@
    - [Sprint 2](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-2-:--11%E2%80%9010%E2%80%902024-au-24%E2%80%9010%E2%80%902024-(CIAMALA-KOMBE-Greg))  
    - [Sprint 3](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-3-:-25%E2%80%9010%E2%80%902024-au-14%E2%80%9011%E2%80%902024)  
    - [Sprint 4](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-4-:-15%E2%80%9011%E2%80%902024-au-28%E2%80%9011%E2%80%902024)   
-   - [Sprint 5](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-5) 
+   - [Sprint 5](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Sprint-5-:-29%E2%80%9011%E2%80%902024-au-15%E2%80%9012%E2%80%902024) 
 
 
 [7. Technologies](https://github.com/He202120/Projet-Integration-Grp-2/wiki/Technologies)    
