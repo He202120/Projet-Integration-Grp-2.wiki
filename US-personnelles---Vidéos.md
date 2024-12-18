@@ -31,7 +31,12 @@ Voici le lien vers ma vidéo de présentation:
 
 - [Lien vers la vidéo démo de l'US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EZ--BZytC4lGo_XtDhyVQWsB1f8aIxhcWgHBqXBgNbi6cw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FcfYto)
 
+Voici pour les tests units de l'US:
+
 - [Lien backlog des test unit de l'us ](https://github.com/He202120/Projet-Integration-Grp-2/issues/47)
+
+![test validation](https://github.com/user-attachments/assets/0efd8eea-e5bd-4f8f-a1af-eaaac3f5b9f5)
+
 
 ## TRAN THI Tony : 
 
