@@ -15,7 +15,12 @@
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  
 -[Lien vers la vidéo de démo de l'US perso]
 
-### Jérôme Verkyndt:
+## Jérôme Verkyndt:
+### US28 (US perso)
+
+
+![image](https://github.com/user-attachments/files/18184346/usPh.pdf)
+
 - [Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)
 - Liens vers les vidéos de démo de la US perso
 
