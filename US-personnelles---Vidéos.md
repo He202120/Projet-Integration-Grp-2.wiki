@@ -13,7 +13,7 @@
 
 ### Florian Scalais:
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  
--[Lien vers la vidéo de démo de l'US perso]
+-[Lien vers la vidéo démo de l'US](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EZ--BZytC4lGo_XtDhyVQWsB1f8aIxhcWgHBqXBgNbi6cw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FcfYto)
 
 ## Jérôme Verkyndt
 ### US28 Tableau de Bord des activités des Parkings (US perso):
