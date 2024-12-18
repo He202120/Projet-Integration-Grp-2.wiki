@@ -15,13 +15,17 @@
 -[Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  
 -[Lien vers la vidéo de démo de l'US perso]
 
-## Jérôme Verkyndt:
-### US28 (US perso)
+## Jérôme Verkyndt
+### US28 Tableau de Bord des activités des Parkings (US perso):
 
+Voilà mon US perso, c'est la page de monitoring des parkings qui permet à l'administrateur de voir les voitures présentes dans chaque parking en temps réel pour voir le niveau de fréquentation et aussi pouvoir voir la liste des voitures présentes et trier cette liste pour mieux s'y retrouver.
 
-![Description de l'image](https://github.com/user-attachments/files/18184346/usPh.pdf)
+![usPerso](https://github.com/user-attachments/assets/3906e6f1-be7a-47b8-ace5-4557fc3f2697)
 
+Voici le lien de mon US dans les backlogs. Vous pouvez y retrouver sa description ainsi que tous les commits liés à cette US:
 - [Lien vers le backlog](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)
+
+Voici le lien vers ma vidéo de présentation:
 - Liens vers les vidéos de démo de la US perso
 
 ### TRAN THI Tony : 
