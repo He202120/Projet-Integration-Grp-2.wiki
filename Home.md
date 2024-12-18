@@ -8,7 +8,7 @@ Ciamala-K. G. | CiamalaKombeGreg | [Carte d'accès parking](https://github.com/u
 Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
 Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) |   
 Scalais.F | Fscalais | [Détection de plaque d'immatriculation](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  |  
-Tran Thi.T | Schuuka |  |  
+Tran Thi.T | Schuuka | [Hébergement sur vps](https://github.com/He202120/Projet-Integration-Grp-2/issues/46) |  
 
 ### Nom du projet : ParkSmart
 
@@ -18,7 +18,7 @@ Gestionnaire de parking où il faut pré-enregistrer sa plaque pour pouvoir entr
 ### [lien vers le résumé des activités](https://ephec.sharepoint.com/:x:/r/sites/2024ProjetdintgrationT3042-Groupe2/Documents%20partages/G2-Parking/G02_Int%C3%A9gration-2024_Resume-activites_Retrospective.xlsx?d=wbe159567d5b14d5d8485b4ec0e48c08c&csf=1&web=1&e=FaIE5s)
 
 
-### Lien vers l'application  
+### [Lien vers l'application](https://57.128.172.233/)  
 
 ### Lien vers le gestionnaire de sources
 
