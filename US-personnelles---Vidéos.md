@@ -41,6 +41,9 @@ Je me suis occupé de l’hébergement de l’application en utilisant un VPS. P
 -[Lien vers la vidéo de démo de l'US perso](https://youtu.be/i5R9lp9MVRc)
 
 ## Dimitri Meeus:
+### Description:
+l'Administrateur dois pouvoir à tout moment créer un abonnement, modifié son prix et pouvoir le supprimer sur une page administrateur dédié à cela.
+l'Utilisateur dois pouvoir voire sur une page dédier, son abonnement actuel, jusqu'à quel date il est valide et pouvoir sélectionner s'il le souhaite un autre abonnement disponible à tout moment.
 - [Liens de la vidéo US perso](https://www.youtube.com/watch?v=YKLbokqCSUg)
 - [Liens des Commits](https://github.com/He202120/Projet-Integration-Grp-2/commit/a7de89cba55eefc8a89af85b1d57f617b237fefc)
 ### Liens du Backlog (US séparé en deux partie) :
@@ -53,7 +56,7 @@ Je me suis occupé de l’hébergement de l’application en utilisant un VPS. P
 - [ajout update et delete](https://github.com/He202120/Projet-Integration-Grp-2/commit/2459da0c2864700771d64d060a5569b40efa487c)
 - [user update en temps réel subscription](https://github.com/He202120/Projet-Integration-Grp-2/commit/c15d2acf12908c11a873d433305d9454f9a18819)
 
-### Wilfried Zanmo 
+## Wilfried Zanmo 
 
 [Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)  
 
