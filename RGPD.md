@@ -49,4 +49,4 @@ L’article 35 du RGPD stipule qu’une **analyse d’impact sur la protection d
 
 ## 7. Pas Encore Implémenter
 
-- Mise en place d'une interface sur le site web pour accepter ou refuser les cookies et pouvoir gérer ceux qu'on souhaite sélectionné ou non
+- Mise en place d'une interface sur le site web pour accepter ou refuser les cookies et pouvoir gérer ceux qu'on souhaite sélectionné ou non.
