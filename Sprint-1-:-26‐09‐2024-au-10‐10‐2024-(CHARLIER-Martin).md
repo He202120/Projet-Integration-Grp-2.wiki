@@ -89,3 +89,4 @@ Pour la démonstration, nous avons demandé à M.Bruno ce qu'il en pensait car n
 CHARLIER Martin : Réalisation du backend un peu compliquée mais le projet avance bien.  
 ZANMO Wilfried : Top!  
 SCALAIS Florian : Le code de détection de plaque avance bien.
+TRAN THI Tony : J'aime bien l'ambiance autour du projet.
