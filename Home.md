@@ -8,9 +8,11 @@ Ciamala-K. G. | CiamalaKombeGreg | [Carte d'accès parking](https://github.com/u
 Zanmo.W | zawil-10 | [Avis utilisateurs](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29) |  
 Verkyndt.J | JeromeVerkyndt | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837) | [Tableau de Bord Parking](https://github.com/He202120/Projet-Integration-Grp-2/issues/28#issue-2640313837)    
 Scalais.F | Fscalais | [Détection de plaque d'immatriculation](https://github.com/He202120/Projet-Integration-Grp-2/issues/14#issuecomment-2537364091)  |  [US PERSO vidéo](https://ephec-my.sharepoint.com/:v:/r/personal/he202124_students_ephec_be/Documents/2024-12-18%2017-31-52.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eBlOlM)[US PERSO vidéo2](https://ephec-my.sharepoint.com/:v:/r/personal/he202124_students_ephec_be/Documents/20241218_172224%20(1).mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aLPZ6S)
-Tran Thi.T | Schuuka | [Hébergement sur vps](https://github.com/He202120/Projet-Integration-Grp-2/issues/46) |  
+Tran Thi.T | Schuuka | [Hébergement sur vps](https://github.com/He202120/Projet-Integration-Grp-2/issues/46) | [Hébergement sur vps](https://github.com/He202120/Projet-Integration-Grp-2/issues/46)
 
 ### Nom du projet : ParkSmart
+
+### Lien de notre vidéo de présentation : [ParkSmart](https://youtu.be/ZAXFxJ9tLkg)
 
 ### Idée du projet :   
 Gestionnaire de parking où il faut pré-enregistrer sa plaque pour pouvoir entrer. Une caméra qui va lire la plaque d'immatriculation et laisser passer seulement les plaques enregistrées dans la base de données. Lorsque la porte s'ouvre, l'administrateur reçoit plusieurs informations tels que la plaque d'immatriculation, la date et l'heure, le numéro du parking et le type d'abonnement de l'utilisateur.
