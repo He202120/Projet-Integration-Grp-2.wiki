@@ -31,7 +31,67 @@ Le but de ParkSmart est d'automatiser la gestion des accès aux parkings grâce 
 
 L'interface est conçue pour être simple à utiliser, offrant une vue en temps réel des véhicules autorisés, et des rapports détaillés pour suivre les activités dans le parking.
 
+## Conception de la base de données (DB)
 
-## Comparaison marché : 
+Voilà le schéma de notre DB en mongoDB. Elle se compose des quatre tables suivantes : User, Admins, Parkings, Subscriptions, Parkingdatas et Avis.
 
-## Liste de contrainte : 
+![dbPhoto](https://github.com/user-attachments/assets/5a8007ba-3f84-494c-861c-3913c58a50c2)
+
+
+### Table des Utilisateurs
+
+name: Le nom de l'utilisateur 
+firstname: Le prénom de l'utilisateur  
+email: L'email de l'utilisateur  
+password: Le mot de passe de l'utilisateur  
+blocked: Indique si l'utilisateur est bloqué (boolean)  
+plate: La plaque d'immatriculation de la voiture de l'utilisateur  
+telephone: Le numéro de téléphone de l'utilisateur  
+parking_id: L'id du parking où l'utilisateur est présent (s'il y est actuellement)  
+type_subscription: Le type de l'abonnement de l'utilisateur 
+subscription_end_date: Date de fin de l'abonnement
+arrival_time: La date et l'heure d'entrée dans le parking  
+requires_accessible_parking: permet de savoir si l'utilisateur est PMR via un boolean.
+createAt: La date de création du compte  
+updateAt: La date de la dernière modification du compte  
+
+### Table Parking
+
+name: Le nom du parking  
+_id: Id du parking
+name: Nom du parking
+contact: Le numéro de téléphone a appeler pour ce parking  
+longitude: La longitude des coordonnées du parking  
+latitude: La latitude des coordonnées du parking  
+max_places: Le nombre maximum de places dans le parking  
+reduced_mobility_spots: Permet de savoir combien de place PMR a ce Parking
+
+### Tables des Avis 
+
+userId: L'identifiant de l'utilisateur (nom de l'utilisateur qui a laissé l'avis)  
+rating: La note attribuée, entre 0 et 5  
+comment: Le commentaire (l'avis laissé par l'utilisateur)  
+createdAt: La date à laquelle l'avis a été rédigé 
+
+### Tables parking data (conserve les donné des entrées)
+parking_name: Nom du parking ou a eu lieu l'entrée
+date: date et heure d'entrée dans le parking
+time: Temp passé dans le parking
+plate: Plaque de la voiture
+
+### Tables des abonnements (subscriptions)
+_id
+name: Nom de l'abonnement
+time: Durée de l'abonnement
+price: Prix de l'abonnement
+createAt: La date de création de l'abonnement
+updateAt: La date de la dernière modification de l'abonnement 
+
+### Table des admins
+
+name: Le nom de l'utilisateur 
+email: L'email de l'admin  
+password: Le mot de passe de l'admin  
+createAt: La date de création du compte admin
+updateAt: La date de la dernière modification du compte admin
+
