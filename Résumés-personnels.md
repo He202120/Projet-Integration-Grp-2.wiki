@@ -18,12 +18,12 @@
 
 ---
 
-### Étudiant 3
-- **Rôle** : 
-- **Contributions** : 
-- **Temps de travail** : 
-- **Apprentissages** : 
-- **Appréciations** : 
+### Verkyndt Jérôme
+- **Rôle** : Developpement informatique
+- **Contributions** : Réalisation site web (backend et frontend) et traitement images (plaques)
+- **Temps de travail** : +78h avec l'apprentisage et la documentation
+- **Apprentissages** : MondoDB, Réact, Traitement d'images
+- **Appréciations** : Bonne communication et répartitions du travail dans le groupe
 
 ---
 
