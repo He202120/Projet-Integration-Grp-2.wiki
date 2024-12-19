@@ -35,6 +35,8 @@ Voici pour les tests units de l'US:
 
 - [Lien backlog des test unit de l'us ](https://github.com/He202120/Projet-Integration-Grp-2/issues/47)
 
+- [vidéo Tests](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EXKbVkkyTe5Mhr4OlHyUg2YB78P5O8J5iCcq2azDRAnCTQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GlK30j)
+
 ![test validation](https://github.com/user-attachments/assets/0efd8eea-e5bd-4f8f-a1af-eaaac3f5b9f5)
 
 
