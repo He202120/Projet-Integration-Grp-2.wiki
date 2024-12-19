@@ -69,7 +69,7 @@ l'Utilisateur dois pouvoir voire sur une page dédier, son abonnement actuel, ju
 ## Wilfried Zanmo 
 
 [Lien vers le backlog](https://github.com/users/He202120/projects/4?pane=issue&itemId=87171030&issue=He202120%7CProjet-Integration-Grp-2%7C29)  
-
+[us_video_perso](https://youtu.be/P5MG1IThDKA)
 # Epic: Gestion des commentaires des utilisateurs
 
 ## Description
