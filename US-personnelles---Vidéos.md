@@ -141,6 +141,7 @@ Etant donné que les US autour ne sont pas asser grosses pour faire passer une U
 
 Vidéo présentation de l'US : [ici](https://www.youtube.com/watch?v=rzF_PX5QkYs)  
 Vidéo présentation de ma seconde US : [ici](https://youtu.be/kwGSHtmNbqo)  
+Vidéo présentation du testing : [ici](https://youtu.be/noO832CT--o)  
 
 En tant qu'administrateur, je voudrais un système de détection d'un véhicule afin de savoir si un véhicule se trouve devant la barrière.
 
